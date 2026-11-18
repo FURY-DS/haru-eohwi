@@ -1,0 +1,1218 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-18",
+  "status": "ready",
+  "generatedAt": "2026-11-18T13:56:32+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "超市",
+          "reading": "ciu1 si5",
+          "meaning": "슈퍼마켓",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "面包",
+          "reading": "min6 baau1",
+          "meaning": "빵",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "牛奶",
+          "reading": "ngau4 naai5",
+          "meaning": "우유",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-4",
+          "word": "一百",
+          "reading": "jat1 baak3",
+          "meaning": "백 (100)",
+          "pos": "숫자"
+        },
+        {
+          "id": "yue-5",
+          "word": "慢慢",
+          "reading": "maan6 maan6",
+          "meaning": "천천히",
+          "pos": "부사"
+        }
+      ],
+      "passage": {
+        "title": "喺超市",
+        "titleKo": "슈퍼에서",
+        "situation": "슈퍼마켓에서 빵과 우유 사기",
+        "sentences": [
+          {
+            "text": "今日我去超市。",
+            "reading": "gam1 jat6 ngo5 heoi3 ciu1 si5.",
+            "ko": "오늘 저는 슈퍼에 가요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "超市",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "我要面包同牛奶。",
+            "reading": "ngo5 jiu3 min6 baau1 tung4 ngau4 naai5.",
+            "ko": "저는 빵과 우유를 주세요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "面包",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "yue-3",
+                "text": "牛奶",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "呢啲面包同牛奶几多钱呀？",
+            "reading": "ni1 di1 min6 baau1 tung4 ngau4 naai5 gei2 do1 cin2 aa3?",
+            "ko": "이 빵과 우유는 얼마예요?",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "面包",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "yue-3",
+                "text": "牛奶",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "老板话：「七十蚊。」",
+            "reading": "lou5 baan2 waa6: \"cat1 sap6 man1.\"",
+            "ko": "사장님이 \"70달러예요\"라고 말해요.",
+            "uses": []
+          },
+          {
+            "text": "我畀佢一百蚊。",
+            "reading": "ngo5 bei2 keoi5 jat1 baak3 man1.",
+            "ko": "저는 그에게 100달러를 줘요.",
+            "uses": [
+              {
+                "wordId": "yue-4",
+                "text": "一百",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "佢话：「慢慢行！」",
+            "reading": "keoi5 waa6: \"maan6 maan6 haang4!\"",
+            "ko": "그가 \"천천히 가세요!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "慢慢",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "我返屋企食面包。",
+            "reading": "ngo5 faan1 uk1 kei2 sik6 min6 baau1.",
+            "ko": "저는 집에 돌아가서 빵을 먹어요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "面包",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "去超市",
+                  "title": "去 + 장소 (~에 가다)",
+                  "explain": "去(heoi3)는 '가다'예요. 去 뒤에 장소를 바로 붙여요. 去超市 = 슈퍼에 가다. 한국어처럼 '에'에 해당하는 말이 필요 없어요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "面包同牛奶",
+                  "title": "同 (~와/과)",
+                  "explain": "同(tung4)은 두 가지를 이어 주는 말이에요. 面包同牛奶 = 빵과 우유. 我要 + 물건 = ~주세요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "呢啲面包",
+                  "title": "呢啲 + 명사 (이 ~들)",
+                  "explain": "呢(ni1)는 '이', 啲(di1)는 여러 개를 가리킬 때 써요. 呢啲面包 = 이 빵들."
+                },
+                {
+                  "pattern": "几多钱呀",
+                  "title": "几多钱 (얼마예요?)",
+                  "explain": "가격을 물을 때 써요. 几多(gei2 do1)는 '얼마', 钱은 '돈'이에요. 끝의 呀는 말투를 부드럽게 해요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "话",
+                  "title": "话 (말하다)",
+                  "explain": "话(waa6)는 '말하다'예요. 老板话：「…」처럼 말한 내용을 뒤에 붙여요."
+                },
+                {
+                  "pattern": "七十蚊",
+                  "title": "蚊 (달러)",
+                  "explain": "蚊(man1)는 말할 때 쓰는 홍콩 달러예요. 숫자 뒤에 붙여요. 七十蚊 = 70달러."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "畀佢一百蚊",
+                  "title": "畀 (주다)",
+                  "explain": "畀(bei2)는 '주다'예요. 畀佢 = 그에게 주다. 佢(keoi5)는 '그/그녀'예요. 一百蚊 = 100달러."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "慢慢行",
+                  "title": "慢慢 + 동사 (천천히 ~하다)",
+                  "explain": "慢慢(maan6 maan6)은 '천천히'예요. 慢慢行 = 천천히 가세요. 가게에서 손님을 보낼 때 자주 쓰는 인사예요."
+                }
+              ]
+            },
+            {
+              "sentence": 7,
+              "items": [
+                {
+                  "pattern": "返屋企",
+                  "title": "返 (돌아가다)",
+                  "explain": "返(faan1)은 '돌아가다'예요. 屋企(uk1 kei2)는 '집'이에요. 返屋企 = 집에 돌아가다."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "去 + 장소 = ~에 가다 (去超市), 同 = ~와/과 (面包同牛奶)",
+            "几多钱呀 = 얼마예요?, 숫자 + 蚊 = ~달러 (七十蚊)",
+            "畀 = 주다, 话 = 말하다, 返屋企 = 집에 돌아가다"
+          ],
+          "compare": [
+            {
+              "this": "同",
+              "other": "和"
+            },
+            {
+              "this": "几多钱",
+              "other": "多少钱"
+            },
+            {
+              "this": "话",
+              "other": "说"
+            },
+            {
+              "this": "畀",
+              "other": "给"
+            },
+            {
+              "this": "屋企",
+              "other": "家"
+            },
+            {
+              "this": "返",
+              "other": "回"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "festival",
+          "reading": "/ˈfɛstəvəl/",
+          "meaning": "축제",
+          "pos": "명사"
+        },
+        {
+          "id": "en-2",
+          "word": "stage",
+          "reading": "/steɪdʒ/",
+          "meaning": "무대",
+          "pos": "명사"
+        },
+        {
+          "id": "en-3",
+          "word": "crowd",
+          "reading": "/kraʊd/",
+          "meaning": "군중, 인파",
+          "pos": "명사"
+        },
+        {
+          "id": "en-4",
+          "word": "performer",
+          "reading": "/pərˈfɔːrmər/",
+          "meaning": "공연자",
+          "pos": "명사"
+        },
+        {
+          "id": "en-5",
+          "word": "local",
+          "reading": "/ˈloʊkəl/",
+          "meaning": "지역의",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-6",
+          "word": "cheerful",
+          "reading": "/ˈtʃɪrfəl/",
+          "meaning": "쾌활한, 밝은",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-7",
+          "word": "popular",
+          "reading": "/ˈpɑːpjələr/",
+          "meaning": "인기 있는",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-8",
+          "word": "attract",
+          "reading": "/əˈtrækt/",
+          "meaning": "끌어들이다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-9",
+          "word": "lively",
+          "reading": "/ˈlaɪvli/",
+          "meaning": "활기찬",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-10",
+          "word": "tradition",
+          "reading": "/trəˈdɪʃən/",
+          "meaning": "전통",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "A Local Festival",
+        "titleKo": "지역 축제",
+        "situation": "토익스피킹 사진 묘사와 의견 말하기 — 지역 축제",
+        "sentences": [
+          {
+            "text": "This photo shows a popular festival in a small local town.",
+            "ko": "이 사진은 작은 지역 마을의 인기 있는 축제를 보여 줘요.",
+            "uses": [
+              {
+                "wordId": "en-7",
+                "text": "popular",
+                "start": 19,
+                "end": 26
+              },
+              {
+                "wordId": "en-1",
+                "text": "festival",
+                "start": 27,
+                "end": 35
+              },
+              {
+                "wordId": "en-5",
+                "text": "local",
+                "start": 47,
+                "end": 52
+              }
+            ]
+          },
+          {
+            "text": "A large crowd is standing in front of the stage, and everyone looks cheerful.",
+            "ko": "많은 사람들이 무대 앞에 서 있고, 모두 밝아 보여요.",
+            "uses": [
+              {
+                "wordId": "en-3",
+                "text": "crowd",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "wordId": "en-2",
+                "text": "stage",
+                "start": 42,
+                "end": 47
+              },
+              {
+                "wordId": "en-6",
+                "text": "cheerful",
+                "start": 68,
+                "end": 76
+              }
+            ]
+          },
+          {
+            "text": "On the stage, a performer is playing the guitar and singing a lively song.",
+            "ko": "무대 위에서 공연자가 기타를 치며 활기찬 노래를 부르고 있어요.",
+            "uses": [
+              {
+                "wordId": "en-2",
+                "text": "stage",
+                "start": 7,
+                "end": 12
+              },
+              {
+                "wordId": "en-4",
+                "text": "performer",
+                "start": 16,
+                "end": 25
+              },
+              {
+                "wordId": "en-9",
+                "text": "lively",
+                "start": 62,
+                "end": 68
+              }
+            ]
+          },
+          {
+            "text": "I think this event is a tradition that attracts visitors from other cities.",
+            "ko": "이 행사는 다른 도시의 방문객을 끌어들이는 전통이라고 생각해요.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "tradition",
+                "start": 24,
+                "end": 33
+              },
+              {
+                "wordId": "en-8",
+                "text": "attracts",
+                "start": 39,
+                "end": 47
+              }
+            ]
+          },
+          {
+            "text": "If I were there, I would stay until the end of the show.",
+            "ko": "제가 거기 있다면 공연이 끝날 때까지 머물 거예요.",
+            "uses": []
+          },
+          {
+            "text": "In my opinion, a local festival like this is great for the whole community.",
+            "ko": "제 의견으로는 이런 지역 축제는 지역 사회 전체에 아주 좋아요.",
+            "uses": [
+              {
+                "wordId": "en-5",
+                "text": "local",
+                "start": 17,
+                "end": 22
+              },
+              {
+                "wordId": "en-1",
+                "text": "festival",
+                "start": 23,
+                "end": 31
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "志愿者",
+          "reading": "zhìyuànzhě",
+          "meaning": "자원봉사자",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-2",
+          "word": "组织",
+          "reading": "zǔzhī",
+          "meaning": "조직하다, 단체",
+          "pos": "동사/명사"
+        },
+        {
+          "id": "zh-3",
+          "word": "照顾",
+          "reading": "zhàogù",
+          "meaning": "돌보다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-4",
+          "word": "耐心",
+          "reading": "nàixīn",
+          "meaning": "인내심, 참을성 있는",
+          "pos": "명사/형용사"
+        },
+        {
+          "id": "zh-5",
+          "word": "陪伴",
+          "reading": "péibàn",
+          "meaning": "곁에 있어 주다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-6",
+          "word": "孤独",
+          "reading": "gūdú",
+          "meaning": "외롭다",
+          "pos": "형용사"
+        },
+        {
+          "id": "zh-7",
+          "word": "回忆",
+          "reading": "huíyì",
+          "meaning": "추억, 회상하다",
+          "pos": "명사/동사"
+        },
+        {
+          "id": "zh-8",
+          "word": "感动",
+          "reading": "gǎndòng",
+          "meaning": "감동하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-9",
+          "word": "意义",
+          "reading": "yìyì",
+          "meaning": "의미",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-10",
+          "word": "珍惜",
+          "reading": "zhēnxī",
+          "meaning": "소중히 여기다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "难忘的志愿活动",
+        "titleKo": "잊을 수 없는 봉사활동",
+        "situation": "양로원에서 자원봉사를 한 경험",
+        "sentences": [
+          {
+            "text": "上个月，我参加了社区组织的志愿者活动。",
+            "reading": "Shàng gè yuè, wǒ cānjiā le shèqū zǔzhī de zhìyuànzhě huódòng.",
+            "ko": "지난달에 저는 지역 사회가 조직한 자원봉사 활동에 참가했어요.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "组织",
+                "start": 10,
+                "end": 12
+              },
+              {
+                "wordId": "zh-1",
+                "text": "志愿者",
+                "start": 13,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "text": "我们的任务是去养老院照顾那里的老人。",
+            "reading": "Wǒmen de rènwu shì qù yǎnglǎoyuàn zhàogù nàlǐ de lǎorén.",
+            "ko": "우리의 임무는 양로원에 가서 그곳의 노인들을 돌보는 것이었어요.",
+            "uses": [
+              {
+                "wordId": "zh-3",
+                "text": "照顾",
+                "start": 10,
+                "end": 12
+              }
+            ]
+          },
+          {
+            "text": "很多老人觉得很孤独，所以我们要有耐心，多陪伴他们。",
+            "reading": "Hěn duō lǎorén juéde hěn gūdú, suǒyǐ wǒmen yào yǒu nàixīn, duō péibàn tāmen.",
+            "ko": "많은 노인이 매우 외로워해서 우리는 인내심을 갖고 그분들 곁에 더 있어 드려야 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-6",
+                "text": "孤独",
+                "start": 7,
+                "end": 9
+              },
+              {
+                "wordId": "zh-4",
+                "text": "耐心",
+                "start": 16,
+                "end": 18
+              },
+              {
+                "wordId": "zh-5",
+                "text": "陪伴",
+                "start": 20,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "text": "一位奶奶给我讲了很多年轻时的回忆。",
+            "reading": "Yí wèi nǎinai gěi wǒ jiǎng le hěn duō niánqīng shí de huíyì.",
+            "ko": "한 할머니가 제게 젊었을 때의 많은 추억을 이야기해 주셨어요.",
+            "uses": [
+              {
+                "wordId": "zh-7",
+                "text": "回忆",
+                "start": 14,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "text": "听着听着，我被她的故事深深地感动了。",
+            "reading": "Tīngzhe tīngzhe, wǒ bèi tā de gùshi shēnshēn de gǎndòng le.",
+            "ko": "듣다 보니 저는 그분의 이야기에 깊이 감동했어요.",
+            "uses": [
+              {
+                "wordId": "zh-8",
+                "text": "感动",
+                "start": 14,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "text": "这次经历让我明白了这件事的意义，也让我更加珍惜身边的人。",
+            "reading": "Zhè cì jīnglì ràng wǒ míngbai le zhè jiàn shì de yìyì, yě ràng wǒ gèngjiā zhēnxī shēnbiān de rén.",
+            "ko": "이번 경험은 이 일의 의미를 깨닫게 했고, 곁에 있는 사람들을 더 소중히 여기게 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-9",
+                "text": "意义",
+                "start": 13,
+                "end": 15
+              },
+              {
+                "wordId": "zh-10",
+                "text": "珍惜",
+                "start": 21,
+                "end": 23
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "デパート",
+          "reading": "デパート",
+          "meaning": "백화점",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-2",
+          "word": "くつ",
+          "reading": "くつ",
+          "meaning": "신발",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "かばん",
+          "reading": "かばん",
+          "meaning": "가방",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-4",
+          "word": "あかい",
+          "reading": "あかい",
+          "meaning": "빨갛다",
+          "pos": "い형용사"
+        },
+        {
+          "id": "ja-5",
+          "word": "たのしい",
+          "reading": "たのしい",
+          "meaning": "즐겁다",
+          "pos": "い형용사"
+        }
+      ],
+      "passage": {
+        "title": "デパートで",
+        "titleKo": "백화점에서",
+        "situation": "친구와 백화점에서 쇼핑하기",
+        "sentences": [
+          {
+            "text": "今日は友だちとデパートへ行きます。",
+            "reading": "きょうはともだちとデパートへいきます。",
+            "ko": "오늘은 친구와 백화점에 가요.",
+            "ruby": [
+              {
+                "t": "今日",
+                "r": "きょう"
+              },
+              {
+                "t": "は"
+              },
+              {
+                "t": "友",
+                "r": "とも"
+              },
+              {
+                "t": "だちとデパートへ"
+              },
+              {
+                "t": "行",
+                "r": "い"
+              },
+              {
+                "t": "きます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "デパート",
+                "start": 7,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "text": "あかいくつを見ます。",
+            "reading": "あかいくつをみます。",
+            "ko": "빨간 신발을 봐요.",
+            "ruby": [
+              {
+                "t": "あかいくつを"
+              },
+              {
+                "t": "見",
+                "r": "み"
+              },
+              {
+                "t": "ます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "あかい",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "wordId": "ja-2",
+                "text": "くつ",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "かわいいですね。",
+            "reading": "かわいいですね。",
+            "ko": "귀엽네요.",
+            "uses": []
+          },
+          {
+            "text": "でも、ちょっと高いです。",
+            "reading": "でも、ちょっとたかいです。",
+            "ko": "하지만 조금 비싸요.",
+            "ruby": [
+              {
+                "t": "でも、ちょっと"
+              },
+              {
+                "t": "高",
+                "r": "たか"
+              },
+              {
+                "t": "いです。"
+              }
+            ],
+            "uses": []
+          },
+          {
+            "text": "それから、かばんも見ます。",
+            "reading": "それから、かばんもみます。",
+            "ko": "그리고 가방도 봐요.",
+            "ruby": [
+              {
+                "t": "それから、かばんも"
+              },
+              {
+                "t": "見",
+                "r": "み"
+              },
+              {
+                "t": "ます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-3",
+                "text": "かばん",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "text": "とてもたのしいです。",
+            "reading": "とてもたのしいです。",
+            "ko": "아주 즐거워요.",
+            "uses": [
+              {
+                "wordId": "ja-5",
+                "text": "たのしい",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "友だちと",
+                  "title": "と (~와 함께)",
+                  "explain": "「と」는 함께 하는 사람을 나타내요. ともだちと = 친구와."
+                },
+                {
+                  "pattern": "デパートへ",
+                  "title": "へ (~로, 가는 곳)",
+                  "explain": "「へ」는 가는 방향이나 장소를 나타내요. デパートへ = 백화점으로. 읽을 때는 「え」라고 읽어요."
+                },
+                {
+                  "pattern": "行きます",
+                  "title": "〜ます (정중한 말투)",
+                  "explain": "「いく」(가다)에 ます를 붙이면 정중한 말이 돼요. いきます = 가요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "あかいくつ",
+                  "title": "い형용사 + 명사",
+                  "explain": "「あかい」(빨갛다)는 い로 끝나는 형용사예요. 명사 앞에 그대로 붙여요. あかいくつ = 빨간 신발."
+                },
+                {
+                  "pattern": "くつを",
+                  "title": "を (~을/를)",
+                  "explain": "「を」는 동작의 대상 뒤에 붙어요. くつをみます = 신발을 봐요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "かわいいですね",
+                  "title": "〜ですね (~네요)",
+                  "explain": "「ね」는 상대에게 동의를 구하거나 감탄할 때 문장 끝에 붙여요. かわいいですね = 귀엽네요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "でも",
+                  "title": "でも (하지만)",
+                  "explain": "앞 말과 반대되는 말을 이을 때 써요. でも、ちょっとたかいです = 하지만 조금 비싸요."
+                },
+                {
+                  "pattern": "高いです",
+                  "title": "い형용사 + です",
+                  "explain": "「たかい」(비싸다)에 です를 붙이면 정중한 말이 돼요. たかいです = 비싸요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "かばんも",
+                  "title": "も (~도)",
+                  "explain": "「も」는 '~도'예요. 앞에서 くつを본 뒤라서 かばんも = 가방도. 「を」 대신 「も」를 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "たのしいです",
+                  "title": "たのしい + です (즐거워요)",
+                  "explain": "「たのしい」(즐겁다)도 い형용사예요. 「とても」(아주)를 앞에 붙이면 뜻이 강해져요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "조사: と(~와 함께) / へ(가는 곳) / を(대상) / も(~도)",
+            "い형용사: あかい くつ(명사 앞), たかいです(です를 붙여 정중하게)",
+            "〜ます = 정중한 동사, でも = 하지만, 〜ですね = ~네요"
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "공연",
+          "meaning": "무대에서 음악이나 연극 등을 사람들에게 보여 주는 일",
+          "meaningZh": "演出；表演",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "예매하다",
+          "meaning": "표를 미리 사 두다",
+          "meaningZh": "预购；提前订票",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-3",
+          "word": "매진",
+          "meaning": "표나 물건이 다 팔려서 남은 것이 없음",
+          "meaningZh": "售罄；卖光",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-4",
+          "word": "좌석",
+          "meaning": "앉을 수 있게 마련된 자리",
+          "meaningZh": "座位",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-5",
+          "word": "입장하다",
+          "meaning": "어떤 장소 안으로 들어가다",
+          "meaningZh": "入场",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-6",
+          "word": "지연되다",
+          "meaning": "정해진 시간보다 늦어지다",
+          "meaningZh": "被延迟；延误",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-7",
+          "word": "안내하다",
+          "meaning": "길이나 방법을 알려 주다",
+          "meaningZh": "引导；指引",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-8",
+          "word": "관람하다",
+          "meaning": "공연이나 전시 등을 구경하다",
+          "meaningZh": "观看；观赏",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-9",
+          "word": "취소하다",
+          "meaning": "하기로 한 일이나 예약을 없애다",
+          "meaningZh": "取消",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-10",
+          "word": "아쉽다",
+          "meaning": "끝나서 서운하거나 부족해서 마음에 차지 않다",
+          "meaningZh": "遗憾；可惜",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "공연을 보러 간 날",
+        "titleZh": "去看演出的那天",
+        "situation": "친구와 공연을 예매하고 관람한 하루",
+        "sentences": [
+          {
+            "text": "친구와 함께 인기 있는 공연을 보려고 한 달 전에 예매했어요.",
+            "zh": "为了和朋友一起看热门演出，我提前一个月就订了票。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "공연",
+                "start": 13,
+                "end": 15
+              },
+              {
+                "wordId": "ko-2",
+                "text": "예매했어요",
+                "start": 28,
+                "end": 33
+              }
+            ]
+          },
+          {
+            "text": "표가 매진될까 봐 걱정했는데, 다행히 앞쪽 좌석을 구할 수 있었어요.",
+            "zh": "我担心票会售罄，幸好买到了靠前的座位。",
+            "uses": [
+              {
+                "wordId": "ko-3",
+                "text": "매진",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "ko-4",
+                "text": "좌석",
+                "start": 24,
+                "end": 26
+              }
+            ]
+          },
+          {
+            "text": "친구는 당일에 갑자기 일이 생겨서 표를 취소할까 고민했지만, 결국 함께 오기로 했어요.",
+            "zh": "朋友当天突然有事，犹豫要不要取消票，但最终还是决定一起来。",
+            "uses": [
+              {
+                "wordId": "ko-9",
+                "text": "취소할",
+                "start": 22,
+                "end": 25
+              }
+            ]
+          },
+          {
+            "text": "공연 당일에 버스를 타고 가다가 길이 막혀서 시작 시간에 늦을 것 같았어요.",
+            "zh": "演出当天坐公交车去的路上堵车，好像要赶不上开场时间了。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "공연",
+                "start": 0,
+                "end": 2
+              }
+            ]
+          },
+          {
+            "text": "다행히 공연이 십 분쯤 지연되어서 무사히 입장할 수 있었어요.",
+            "zh": "幸好演出延迟了十分钟左右，我们顺利地入了场。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "공연",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "ko-6",
+                "text": "지연되어서",
+                "start": 13,
+                "end": 18
+              },
+              {
+                "wordId": "ko-5",
+                "text": "입장할",
+                "start": 23,
+                "end": 26
+              }
+            ]
+          },
+          {
+            "text": "직원이 안내해 주는 대로 자리를 찾아 앉아서 공연을 관람했어요.",
+            "zh": "我们按照工作人员的指引找到位子坐下，观看了演出。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "안내해",
+                "start": 4,
+                "end": 7
+              },
+              {
+                "wordId": "ko-1",
+                "text": "공연",
+                "start": 25,
+                "end": 27
+              },
+              {
+                "wordId": "ko-8",
+                "text": "관람했어요",
+                "start": 29,
+                "end": 34
+              }
+            ]
+          },
+          {
+            "text": "공연이 정말 좋았지만 다음에는 더 일찍 출발하지 않은 것이 조금 아쉬웠어요.",
+            "zh": "演出真的很棒，但没有早点出发这件事让我有点遗憾。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "공연",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ko-10",
+                "text": "아쉬웠어요",
+                "start": 36,
+                "end": 41
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "보려고",
+                  "title": "-(으)려고（为了……）",
+                  "explain": "动词词干加 -(으)려고，表示“为了做某事”的目的，后面接实际的行动。“공연을 보려고 예매했어요”＝为了看演出而订了票。有收音用 -으려고，没有收音用 -려고。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "매진될까 봐",
+                  "title": "-(으)ㄹ까 봐（担心会……）",
+                  "explain": "表示担心可能发生不好的事，所以做了某种准备或感到不安。“매진될까 봐 걱정했어요”＝担心会售罄。后面不能接命令句或劝诱句。"
+                },
+                {
+                  "pattern": "구할 수 있었어요",
+                  "title": "-(으)ㄹ 수 있다（能够……）",
+                  "explain": "表示有能力或有可能。过去式说“-(으)ㄹ 수 있었어요”。否定说“-(으)ㄹ 수 없다”。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "취소할까 고민했지만",
+                  "title": "-(으)ㄹ까 하다（想要……吗）",
+                  "explain": "表示犹豫要不要做某事，常和 고민하다（苦恼）一起用。“취소할까 고민했지만”＝犹豫要不要取消，但是……"
+                },
+                {
+                  "pattern": "오기로 했어요",
+                  "title": "-기로 하다（决定……）",
+                  "explain": "表示决定做某事。“오기로 했어요”＝决定来了。已经做出的决定用 -기로 했다。"
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "가다가",
+                  "title": "-다가（……的途中）",
+                  "explain": "表示一个动作进行到一半，被另一个动作或状况打断。“버스를 타고 가다가 길이 막혀서”＝坐车去的途中遇上了堵车。前后句主语通常相同。"
+                },
+                {
+                  "pattern": "늦을 것 같았어요",
+                  "title": "-(으)ㄹ 것 같다（好像会……）",
+                  "explain": "表示推测或委婉的想法。“늦을 것 같았어요”＝觉得好像会迟到。过去的推测用 -(으)ㄴ 것 같다。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "지연되어서",
+                  "title": "-아/어서（因为……）",
+                  "explain": "表示原因，后面是结果。“지연되어서 입장할 수 있었어요”＝因为延迟了，所以能入场。注意：-아/어서 后面不能接命令句和劝诱句。"
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "안내해 주는 대로",
+                  "title": "-는 대로（按照……）",
+                  "explain": "表示按照前面的内容或方式去做。“직원이 안내해 주는 대로”＝按照职员指引的那样。“-아/어 주다”表示为别人做某事。"
+                }
+              ]
+            },
+            {
+              "sentence": 7,
+              "items": [
+                {
+                  "pattern": "출발하지 않은 것이",
+                  "title": "-지 않다 · -(으)ㄴ 것（没有……的事）",
+                  "explain": "“-지 않다”是否定，“-(으)ㄴ 것”把过去的动作变成名词。“출발하지 않은 것이”＝没有出发（早）这件事。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "目的与担心：-(으)려고（为了）、-(으)ㄹ까 봐（担心会）。",
+            "途中与顺序：-다가（……的途中）、-는 대로（按照……）。",
+            "推测与决定：-(으)ㄹ 것 같다（好像会）、-기로 하다（决定）。"
+          ]
+        }
+      }
+    }
+  }
+}

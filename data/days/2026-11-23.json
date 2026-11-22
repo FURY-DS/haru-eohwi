@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-23",
+  "status": "ready",
+  "generatedAt": "2026-11-23T08:48:18+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "晏昼",
+          "reading": "ngaan3 zau3",
+          "meaning": "오후",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "朋友",
+          "reading": "pang4 jau5",
+          "meaning": "친구",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "地铁",
+          "reading": "dei6 tit3",
+          "meaning": "지하철",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-4",
+          "word": "好多",
+          "reading": "hou2 do1",
+          "meaning": "아주 많은",
+          "pos": "형용사"
+        },
+        {
+          "id": "yue-5",
+          "word": "食嘢",
+          "reading": "sik6 je5",
+          "meaning": "(음식을) 먹다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "周末出街",
+        "titleKo": "주말에 외출하기",
+        "situation": "친구와 지하철을 타고 나가서 먹으러 가기",
+        "sentences": [
+          {
+            "text": "晏昼我同朋友出街。",
+            "reading": "ngaan3 zau3 ngo5 tung4 pang4 jau5 ceot1 gaai1.",
+            "ko": "오후에 저는 친구와 외출해요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "晏昼",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "yue-2",
+                "text": "朋友",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "我哋搭地铁去铜锣湾。",
+            "reading": "ngo5 dei6 daap3 dei6 tit3 heoi3 tung4 lo4 waan1.",
+            "ko": "우리는 지하철을 타고 코즈웨이베이에 가요.",
+            "uses": [
+              {
+                "wordId": "yue-3",
+                "text": "地铁",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "地铁入面好多人。",
+            "reading": "dei6 tit3 jap6 min6 hou2 do1 jan4.",
+            "ko": "지하철 안에 사람이 아주 많아요.",
+            "uses": [
+              {
+                "wordId": "yue-3",
+                "text": "地铁",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "yue-4",
+                "text": "好多",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "我哋想食嘢。",
+            "reading": "ngo5 dei6 soeng2 sik6 je5.",
+            "ko": "우리는 뭔가 먹고 싶어요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "食嘢",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "朋友话：「去食面啦！」",
+            "reading": "pang4 jau5 waa6: \"heoi3 sik6 min6 laa1!\"",
+            "ko": "친구가 \"국수 먹으러 가자!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "朋友",
+                "start": 0,
+                "end": 2
+              }
+            ]
+          },
+          {
+            "text": "我话：「好呀！」",
+            "reading": "ngo5 waa6: \"hou2 aa3!\"",
+            "ko": "저는 \"좋아!\"라고 말해요.",
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "同朋友",
+                  "title": "同 + 사람 (~와 함께)",
+                  "explain": "同(tung4)은 '~와/과'예요. 同朋友 = 친구와 함께. 한국어와 달리 동사 앞에 놓여요: 我同朋友出街 = 저는 친구와 외출해요."
+                },
+                {
+                  "pattern": "出街",
+                  "title": "出街 (외출하다, 놀러 나가다)",
+                  "explain": "出街(ceot1 gaai1)는 집 밖으로 나가 돌아다니며 논다는 뜻이에요. 쇼핑이나 식사처럼 가볍게 나갈 때 자주 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "我哋",
+                  "title": "我哋 (우리)",
+                  "explain": "哋(dei6)를 붙이면 복수가 돼요. 我 = 나, 我哋 = 우리. 你哋 = 너희, 佢哋 = 그들."
+                },
+                {
+                  "pattern": "搭地铁",
+                  "title": "搭 + 탈것 (~을 타다)",
+                  "explain": "搭(daap3)는 지하철, 버스 같은 탈것을 '타다'예요. 搭地铁 = 지하철을 타다."
+                },
+                {
+                  "pattern": "去铜锣湾",
+                  "title": "去 + 장소 (~에 가다)",
+                  "explain": "去(heoi3) 뒤에 장소를 바로 붙여요. 한국어의 '에'에 해당하는 말이 필요 없어요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "好多人",
+                  "title": "好 + 형용사 (아주 ~하다)",
+                  "explain": "好(hou2)는 '아주'예요. 好多人 = 사람이 아주 많다. 광둥어는 형용사 앞에 係(이다)를 넣지 않아요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "想食嘢",
+                  "title": "想 + 동사 (~하고 싶다)",
+                  "explain": "想(soeng2) 뒤에 동사를 붙이면 '~하고 싶다'예요. 食嘢(sik6 je5)는 음식을 먹는다는 말이에요. 想食嘢 = 먹고 싶다."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "话",
+                  "title": "话 (말하다)",
+                  "explain": "话(waa6)는 '말하다'예요. 朋友话：「…」처럼 말한 내용을 뒤에 붙여요."
+                },
+                {
+                  "pattern": "啦",
+                  "title": "문장 끝말 啦",
+                  "explain": "啦(laa1)는 '~하자, ~해요'처럼 권하거나 결정을 알리는 느낌을 더해요. 去食面啦 = 국수 먹으러 가자."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "好呀",
+                  "title": "好呀 (좋아!)",
+                  "explain": "好(hou2)는 '좋다'예요. 呀(aa3)를 붙이면 부드럽고 기쁜 대답이 돼요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "去 + 장소, 想 + 동사, 搭 + 탈것: 동사가 목적어 앞에 와요 (去铜锣湾, 想食嘢, 搭地铁).",
+            "好 + 형용사 = 아주 ~하다 (好多人). 係를 넣지 않아요.",
+            "끝말 啦(~하자), 呀(부드럽게)가 말투를 만들어요."
+          ],
+          "compare": [
+            {
+              "this": "晏昼",
+              "other": "下午"
+            },
+            {
+              "this": "同",
+              "other": "和 / 跟"
+            },
+            {
+              "this": "搭",
+              "other": "乘 / 坐"
+            },
+            {
+              "this": "好多",
+              "other": "很多"
+            },
+            {
+              "this": "食嘢",
+              "other": "吃东西"
+            },
+            {
+              "this": "话",
+              "other": "说"
+            },
+            {
+              "this": "出街",
+              "other": "出门"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "apartment",
+          "reading": "/əˈpɑːrtmənt/",
+          "meaning": "아파트, 주거 공간",
+          "pos": "명사"
+        },
+        {
+          "id": "en-2",
+          "word": "neighborhood",
+          "reading": "/ˈneɪbərhʊd/",
+          "meaning": "동네, 이웃",
+          "pos": "명사"
+        },
+        {
+          "id": "en-3",
+          "word": "rent",
+          "reading": "/rɛnt/",
+          "meaning": "집세, 임대료",
+          "pos": "명사"
+        },
+        {
+          "id": "en-4",
+          "word": "spacious",
+          "reading": "/ˈspeɪʃəs/",
+          "meaning": "널찍한",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-5",
+          "word": "furnished",
+          "reading": "/ˈfɜːrnɪʃt/",
+          "meaning": "가구가 갖춰진",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-6",
+          "word": "landlord",
+          "reading": "/ˈlændlɔːrd/",
+          "meaning": "집주인",
+          "pos": "명사"
+        },
+        {
+          "id": "en-7",
+          "word": "lease",
+          "reading": "/liːs/",
+          "meaning": "임대 계약",
+          "pos": "명사"
+        },
+        {
+          "id": "en-8",
+          "word": "deposit",
+          "reading": "/dɪˈpɑːzɪt/",
+          "meaning": "보증금",
+          "pos": "명사"
+        },
+        {
+          "id": "en-9",
+          "word": "noisy",
+          "reading": "/ˈnɔɪzi/",
+          "meaning": "시끄러운",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-10",
+          "word": "commute",
+          "reading": "/kəˈmjuːt/",
+          "meaning": "통근",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "Choosing a New Apartment",
+        "titleKo": "새 아파트 고르기",
+        "situation": "토익스피킹 — 최근 이사한 집에 대해 말하기",
+        "sentences": [
+          {
+            "text": "I recently moved into a new apartment in a quiet neighborhood.",
+            "ko": "저는 최근 조용한 동네의 새 아파트로 이사했어요.",
+            "uses": [
+              {
+                "wordId": "en-1",
+                "text": "apartment",
+                "start": 28,
+                "end": 37
+              },
+              {
+                "wordId": "en-2",
+                "text": "neighborhood",
+                "start": 49,
+                "end": 61
+              }
+            ]
+          },
+          {
+            "text": "The rent is reasonable, and the rooms are spacious and furnished.",
+            "ko": "집세가 합리적이고, 방은 널찍하며 가구도 갖춰져 있어요.",
+            "uses": [
+              {
+                "wordId": "en-3",
+                "text": "rent",
+                "start": 4,
+                "end": 8
+              },
+              {
+                "wordId": "en-4",
+                "text": "spacious",
+                "start": 42,
+                "end": 50
+              },
+              {
+                "wordId": "en-5",
+                "text": "furnished",
+                "start": 55,
+                "end": 64
+              }
+            ]
+          },
+          {
+            "text": "My landlord asked me to sign a one-year lease and pay a deposit.",
+            "ko": "집주인은 제게 1년 임대 계약서에 서명하고 보증금을 내라고 했어요.",
+            "uses": [
+              {
+                "wordId": "en-6",
+                "text": "landlord",
+                "start": 3,
+                "end": 11
+              },
+              {
+                "wordId": "en-7",
+                "text": "lease",
+                "start": 40,
+                "end": 45
+              },
+              {
+                "wordId": "en-8",
+                "text": "deposit",
+                "start": 56,
+                "end": 63
+              }
+            ]
+          },
+          {
+            "text": "My old place was noisy at night, so I could not sleep well.",
+            "ko": "예전 집은 밤에 시끄러워서 잠을 잘 잘 수 없었어요.",
+            "uses": [
+              {
+                "wordId": "en-9",
+                "text": "noisy",
+                "start": 17,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "text": "Now my commute to work is only twenty minutes by subway.",
+            "ko": "지금은 지하철로 출근하는 데 20분밖에 안 걸려요.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "commute",
+                "start": 7,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "text": "I think choosing the right home makes daily life much easier.",
+            "ko": "알맞은 집을 고르면 일상이 훨씬 편해진다고 생각해요.",
+            "uses": []
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "下载",
+          "reading": "xiàzài",
+          "meaning": "다운로드하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-2",
+          "word": "软件",
+          "reading": "ruǎnjiàn",
+          "meaning": "소프트웨어, 앱",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-3",
+          "word": "功能",
+          "reading": "gōngnéng",
+          "meaning": "기능",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-4",
+          "word": "网络",
+          "reading": "wǎngluò",
+          "meaning": "네트워크, 인터넷",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-5",
+          "word": "信号",
+          "reading": "xìnhào",
+          "meaning": "신호, 수신 상태",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-6",
+          "word": "登录",
+          "reading": "dēnglù",
+          "meaning": "로그인하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-7",
+          "word": "安全",
+          "reading": "ānquán",
+          "meaning": "안전, 보안",
+          "pos": "명사/형용사"
+        },
+        {
+          "id": "zh-8",
+          "word": "密码",
+          "reading": "mìmǎ",
+          "meaning": "비밀번호",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-9",
+          "word": "隐私",
+          "reading": "yǐnsī",
+          "meaning": "사생활, 프라이버시",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-10",
+          "word": "更新",
+          "reading": "gēngxīn",
+          "meaning": "업데이트하다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "我的新手机",
+        "titleKo": "나의 새 휴대폰",
+        "situation": "새 휴대폰을 사서 설정하고 사용하는 이야기",
+        "sentences": [
+          {
+            "text": "我买了新手机，第一件事就是下载几个常用的软件。",
+            "reading": "Wǒ mǎi le xīn shǒujī, dì yī jiàn shì jiù shì xiàzài jǐ gè chángyòng de ruǎnjiàn.",
+            "ko": "저는 새 휴대폰을 사서, 가장 먼저 자주 쓰는 앱 몇 개를 내려받았어요.",
+            "uses": [
+              {
+                "wordId": "zh-1",
+                "text": "下载",
+                "start": 13,
+                "end": 15
+              },
+              {
+                "wordId": "zh-2",
+                "text": "软件",
+                "start": 20,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "text": "这些软件的功能很多，不过有的需要连接网络才能用。",
+            "reading": "Zhèxiē ruǎnjiàn de gōngnéng hěn duō, bùguò yǒu de xūyào liánjiē wǎngluò cái néng yòng.",
+            "ko": "이 앱들은 기능이 많지만, 어떤 것은 인터넷에 연결해야 쓸 수 있어요.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "软件",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "zh-3",
+                "text": "功能",
+                "start": 5,
+                "end": 7
+              },
+              {
+                "wordId": "zh-4",
+                "text": "网络",
+                "start": 18,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "text": "有时信号不好，我连账号都登录不上。",
+            "reading": "Yǒushí xìnhào bù hǎo, wǒ lián zhànghào dōu dēnglù bú shàng.",
+            "ko": "가끔 신호가 좋지 않으면 계정에 로그인조차 못 해요.",
+            "uses": [
+              {
+                "wordId": "zh-5",
+                "text": "信号",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "zh-6",
+                "text": "登录",
+                "start": 12,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "text": "为了安全，我给手机设置了复杂的密码。",
+            "reading": "Wèile ānquán, wǒ gěi shǒujī shèzhì le fùzá de mìmǎ.",
+            "ko": "보안을 위해 저는 휴대폰에 복잡한 비밀번호를 설정했어요.",
+            "uses": [
+              {
+                "wordId": "zh-7",
+                "text": "安全",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "zh-8",
+                "text": "密码",
+                "start": 15,
+                "end": 17
+              }
+            ]
+          },
+          {
+            "text": "朋友提醒我，别随便泄露隐私，也要定期更新系统。",
+            "reading": "Péngyou tíxǐng wǒ, bié suíbiàn xièlòu yǐnsī, yě yào dìngqī gēngxīn xìtǒng.",
+            "ko": "친구는 사생활을 함부로 노출하지 말고, 시스템도 정기적으로 업데이트하라고 일러 줬어요.",
+            "uses": [
+              {
+                "wordId": "zh-9",
+                "text": "隐私",
+                "start": 11,
+                "end": 13
+              },
+              {
+                "wordId": "zh-10",
+                "text": "更新",
+                "start": 18,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "text": "现在我用得很熟练了。",
+            "reading": "Xiànzài wǒ yòng de hěn shúliàn le.",
+            "ko": "이제 저는 아주 능숙하게 써요.",
+            "uses": []
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "電車",
+          "reading": "でんしゃ",
+          "meaning": "전철",
+          "pos": "명사",
+          "ruby": [
+            {
+              "t": "電車",
+              "r": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "id": "ja-2",
+          "word": "としょかん",
+          "reading": "としょかん",
+          "meaning": "도서관",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "しずか",
+          "reading": "しずか",
+          "meaning": "조용하다",
+          "pos": "な형용사"
+        },
+        {
+          "id": "ja-4",
+          "word": "じかん",
+          "reading": "じかん",
+          "meaning": "시간",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-5",
+          "word": "かえる",
+          "reading": "かえる",
+          "meaning": "돌아가다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "としょかんで",
+        "titleKo": "도서관에서",
+        "situation": "전철을 타고 도서관에 가서 책 읽기",
+        "sentences": [
+          {
+            "text": "電車でとしょかんへ行きます。",
+            "reading": "でんしゃでとしょかんへいきます。",
+            "ko": "전철을 타고 도서관에 가요.",
+            "ruby": [
+              {
+                "t": "電車",
+                "r": "でんしゃ"
+              },
+              {
+                "t": "でとしょかんへ"
+              },
+              {
+                "t": "行",
+                "r": "い"
+              },
+              {
+                "t": "きます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "電車",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ja-2",
+                "text": "としょかん",
+                "start": 3,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "text": "としょかんはしずかです。",
+            "reading": "としょかんはしずかです。",
+            "ko": "도서관은 조용해요.",
+            "uses": [
+              {
+                "wordId": "ja-2",
+                "text": "としょかん",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "wordId": "ja-3",
+                "text": "しずか",
+                "start": 6,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "ほんをよみます。",
+            "reading": "ほんをよみます。",
+            "ko": "책을 읽어요.",
+            "uses": []
+          },
+          {
+            "text": "じかんがありますから、ゆっくりよみます。",
+            "reading": "じかんがありますから、ゆっくりよみます。",
+            "ko": "시간이 있으니까 천천히 읽어요.",
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "じかん",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "text": "ごじにうちへかえります。",
+            "reading": "ごじにうちへかえります。",
+            "ko": "5시에 집에 돌아가요.",
+            "uses": [
+              {
+                "wordId": "ja-5",
+                "text": "かえり",
+                "start": 6,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "あしたもきます。",
+            "reading": "あしたもきます。",
+            "ko": "내일도 와요.",
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "電車で",
+                  "title": "で (~로, 타고)",
+                  "explain": "「で」는 방법이나 수단을 나타내요. でんしゃで = 전철로. 「でんしゃでいきます」는 '전철로 가요'예요."
+                },
+                {
+                  "pattern": "へ",
+                  "title": "へ (~로, 가는 방향)",
+                  "explain": "「へ」는 가는 곳을 나타내요. 글자는 「へ」이지만 읽을 때는 「え」라고 소리 내요. としょかんへ = 도서관으로."
+                },
+                {
+                  "pattern": "行きます",
+                  "title": "〜ます (정중한 말투)",
+                  "explain": "「いく」(가다)의 정중한 말이에요. いく → いき + ます = 가요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "としょかんは",
+                  "title": "は (~은/는)",
+                  "explain": "「は」는 이야기의 주제를 나타내요. 글자는 「は」이지만 읽을 때는 「わ」라고 소리 내요."
+                },
+                {
+                  "pattern": "しずかです",
+                  "title": "しずかです (조용해요)",
+                  "explain": "「しずか」(조용하다)에 「です」를 붙이면 정중한 말이 돼요. しずかです = 조용해요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "ほんを",
+                  "title": "を (~을/를)",
+                  "explain": "「を」는 동작의 대상 뒤에 붙어요. ほんをよみます = 책을 읽어요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "じかんがあります",
+                  "title": "が + あります (~이 있어요)",
+                  "explain": "「が」는 있는 것을 나타내고, 「あります」는 '있어요'예요. じかんがあります = 시간이 있어요."
+                },
+                {
+                  "pattern": "から",
+                  "title": "〜から (~이니까)",
+                  "explain": "문장 끝에 「から」를 붙이면 이유를 말해요. ありますから = 있으니까. 뒤에 결과가 이어져요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "ごじに",
+                  "title": "に (~에, 시각)",
+                  "explain": "「に」는 시각 뒤에 붙어서 '~에'가 돼요. ごじに = 5시에."
+                },
+                {
+                  "pattern": "かえります",
+                  "title": "かえります (돌아가요)",
+                  "explain": "「かえる」(돌아가다)의 정중한 말이에요. かえる → かえり + ます. 집이나 원래 있던 곳으로 돌아갈 때 써요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "조사: で(수단) / へ(방향) / は(주제) / を(대상) / が(있는 것) / に(시각).",
+            "말투: 〜ます(가요·읽어요) / 〜です(~예요·~해요).",
+            "〜から = ~이니까 (이유). は는 「わ」, へ는 「え」로 읽어요."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "증상",
+          "meaning": "병 때문에 몸에 나타나는 모습",
+          "meaningZh": "症状",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "접수하다",
+          "meaning": "병원에서 진료를 받으려고 이름을 적어 내다",
+          "meaningZh": "挂号；登记受理",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-3",
+          "word": "진료",
+          "meaning": "의사가 환자를 살펴보고 치료하는 일",
+          "meaningZh": "诊疗；看病",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-4",
+          "word": "회복하다",
+          "meaning": "나빠진 몸이나 상태가 다시 좋아지다",
+          "meaningZh": "恢复",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-5",
+          "word": "처방전",
+          "meaning": "의사가 환자에게 필요한 약을 적어 준 종이",
+          "meaningZh": "处方笺",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-6",
+          "word": "약국",
+          "meaning": "약사가 약을 파는 곳",
+          "meaningZh": "药店",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-7",
+          "word": "부작용",
+          "meaning": "약을 먹을 때 원하는 효과 말고 생기는 나쁜 반응",
+          "meaningZh": "副作用",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-8",
+          "word": "건강보험",
+          "meaning": "아플 때 병원비를 도와주는 나라의 제도",
+          "meaningZh": "健康保险",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-9",
+          "word": "부담하다",
+          "meaning": "돈이나 책임을 맡아서 내다",
+          "meaningZh": "承担；负担",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-10",
+          "word": "검진",
+          "meaning": "병이 있는지 알아보려고 몸을 살펴보는 일",
+          "meaningZh": "检查；体检",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "병원에서 진료받기",
+        "titleZh": "在医院看病",
+        "situation": "몸이 아파서 병원과 약국에 간 하루",
+        "sentences": [
+          {
+            "text": "며칠 동안 증상이 계속되어서 병원에 가서 접수했어요.",
+            "zh": "症状持续了好几天，所以去医院挂了号。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "증상",
+                "start": 6,
+                "end": 8
+              },
+              {
+                "wordId": "ko-2",
+                "text": "접수했어요",
+                "start": 23,
+                "end": 28
+              }
+            ]
+          },
+          {
+            "text": "의사 선생님은 진료를 마친 뒤에 회복하는 데 일주일쯤 걸릴 텐데 무리하지 말라고 했어요.",
+            "zh": "医生看完诊后说，恢复大概需要一周，让我不要勉强。",
+            "uses": [
+              {
+                "wordId": "ko-3",
+                "text": "진료",
+                "start": 8,
+                "end": 10
+              },
+              {
+                "wordId": "ko-4",
+                "text": "회복하는",
+                "start": 18,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "text": "처방전을 받아서 약국에 갔는데 사람이 많아서 한참 기다렸어요.",
+            "zh": "拿到处方笺后去了药店，可是人很多，等了很久。",
+            "uses": [
+              {
+                "wordId": "ko-5",
+                "text": "처방전",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "wordId": "ko-6",
+                "text": "약국",
+                "start": 9,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "text": "약사는 부작용이 생길 수 있으니 설명서를 잘 읽어 보라고 했어요.",
+            "zh": "药剂师说可能会有副作用，让我仔细阅读说明书。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "부작용",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "건강보험 덕분에 병원비를 전부 부담하지 않아도 되어서 다행이었어요.",
+            "zh": "多亏有健康保险，不用全额承担医疗费，真是万幸。",
+            "uses": [
+              {
+                "wordId": "ko-8",
+                "text": "건강보험",
+                "start": 0,
+                "end": 4
+              },
+              {
+                "wordId": "ko-9",
+                "text": "부담하지",
+                "start": 17,
+                "end": 21
+              }
+            ]
+          },
+          {
+            "text": "다음에는 아프기 전에 정기적으로 검진을 받아 봐야겠다는 생각이 들었어요.",
+            "zh": "我心想，下次应该趁没生病时定期去做检查。",
+            "uses": [
+              {
+                "wordId": "ko-10",
+                "text": "검진",
+                "start": 18,
+                "end": 20
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "계속되어서",
+                  "title": "-아/어서（因为……所以……）",
+                  "explain": "表示原因。“증상이 계속되어서”＝因为症状持续，（所以去了医院）。-아/어서 前后的主语通常相同，后面不能接命令句和劝诱句。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "마친 뒤에",
+                  "title": "-(으)ㄴ 뒤에（……之后）",
+                  "explain": "动词词干加 -(으)ㄴ 뒤에，表示前一个动作结束后再做后一个动作，与 -(으)ㄴ 후에 意思相同。“진료를 마친 뒤에”＝看完诊之后。"
+                },
+                {
+                  "pattern": "걸릴 텐데",
+                  "title": "-(으)ㄹ 텐데（想必会……，所以……）",
+                  "explain": "表示说话人的推测，并带出与之相关的建议或担心。“일주일쯤 걸릴 텐데 무리하지 마세요”＝大概要花一周，所以请不要勉强。"
+                },
+                {
+                  "pattern": "무리하지 말라고",
+                  "title": "-지 말라고 하다（让……不要……）",
+                  "explain": "转述别人的禁止或劝告。“무리하지 마세요”（请不要勉强）转述成“무리하지 말라고 했어요”（他让我不要勉强）。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "갔는데",
+                  "title": "-(으)ㄴ/는데（……，可是……）",
+                  "explain": "先交代背景，再带出对照或后续情况。“약국에 갔는데 사람이 많아서”＝去了药店，可是人很多。语气比较柔和。"
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "수 있으니",
+                  "title": "-(으)ㄹ 수 있으니（因为可能会……）",
+                  "explain": "-(으)ㄹ 수 있다 表示可能性，加 -(으)니 表示理由。“부작용이 생길 수 있으니”＝因为可能会出现副作用。"
+                },
+                {
+                  "pattern": "읽어 보라고",
+                  "title": "-아/어 보다 + -(으)라고 하다",
+                  "explain": "-아/어 보다 表示尝试或“看一看”；-(으)라고 하다 表示转述命令。“읽어 보라고 했어요”＝他让我读一读。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "덕분에",
+                  "title": "N 덕분에（多亏……）",
+                  "explain": "接在名词后，表示因为对方或某事的帮助而得到好结果，与带负面意味的“때문에”“바람에”不同。“건강보험 덕분에”＝多亏有健康保险。"
+                },
+                {
+                  "pattern": "않아도 되어서",
+                  "title": "-지 않아도 되다（不用……也可以）",
+                  "explain": "表示没有必要做某事。“부담하지 않아도 돼요”＝不必承担。口语里常说成“안 해도 돼요”。"
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "받아 봐야겠다는",
+                  "title": "-아/어 봐야겠다 + -다는 생각",
+                  "explain": "-아/어 봐야겠다 表示说话人下决心“应该试一试/做做看”；-다는 생각이 들다 表示“心里有了……的想法”。合起来：我觉得应该去做检查。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "原因与结果：-아/어서（因为……）、덕분에（多亏……）、-(으)ㄹ 수 있으니（因为可能会……）。",
+            "推测与转述：-(으)ㄹ 텐데（想必会……）、-(으)라고／-지 말라고 하다（让……／让别……）。",
+            "否定与决心：-지 않아도 되다（不用……）、-아/어 봐야겠다（应该试着……）。"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-25",
+  "status": "ready",
+  "generatedAt": "2026-11-25T08:48:50+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "雪糕",
+          "reading": "syut3 gou1",
+          "meaning": "아이스크림",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "芒果",
+          "reading": "mong1 gwo2",
+          "meaning": "망고",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "甜",
+          "reading": "tim4",
+          "meaning": "달다",
+          "pos": "형용사"
+        },
+        {
+          "id": "yue-4",
+          "word": "请客",
+          "reading": "ceng2 haak3",
+          "meaning": "한턱내다",
+          "pos": "동사"
+        },
+        {
+          "id": "yue-5",
+          "word": "多谢",
+          "reading": "do1 ze6",
+          "meaning": "고마워요 (선물·호의에)",
+          "pos": "표현"
+        }
+      ],
+      "passage": {
+        "title": "去食雪糕",
+        "titleKo": "아이스크림 먹으러 가요",
+        "situation": "친구와 디저트 가게에 가서 주문하고 계산하기",
+        "sentences": [
+          {
+            "text": "今日我同阿明去食雪糕。",
+            "reading": "gam1 jat6 ngo5 tung4 aa3 ming4 heoi3 sik6 syut3 gou1.",
+            "ko": "오늘 저는 아밍과 아이스크림를 먹으러 가요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "雪糕",
+                "start": 8,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "text": "我要芒果雪糕。",
+            "reading": "ngo5 jiu3 mong1 gwo2 syut3 gou1.",
+            "ko": "저는 망고 아이스크림 주세요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "芒果",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "yue-1",
+                "text": "雪糕",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "阿明话：「呢碗好甜呀！」",
+            "reading": "aa3 ming4 waa6: \"ni1 wun2 hou2 tim4 aa3!\"",
+            "ko": "아밍이 \"이 그릇 정말 달아요!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-3",
+                "text": "甜",
+                "start": 8,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "我话：「今日我请客！」",
+            "reading": "ngo5 waa6: \"gam1 jat6 ngo5 ceng2 haak3!\"",
+            "ko": "저는 \"오늘은 제가 쏠게요!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-4",
+                "text": "请客",
+                "start": 7,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "阿明话：「多谢你！」",
+            "reading": "aa3 ming4 waa6: \"do1 ze6 nei5!\"",
+            "ko": "아밍이 \"고마워요!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "多谢",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "我哋都好开心。",
+            "reading": "ngo5 dei6 dou1 hou2 hoi1 sam1.",
+            "ko": "우리 둘 다 정말 기뻐요.",
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "今日",
+                  "title": "今日 (오늘)",
+                  "explain": "今日(gam1 jat6)는 \"오늘\"이에요. 시간을 나타내는 말은 보통 문장 맨 앞이나 주어 앞에 와요."
+                },
+                {
+                  "pattern": "同阿明",
+                  "title": "同 + 사람 (~와/과)",
+                  "explain": "同(tung4)은 \"~와 함께\"예요. 我同阿明 = 나와 아밍. 同 뒤에 함께하는 사람을 말해요."
+                },
+                {
+                  "pattern": "去食雪糕",
+                  "title": "去 + 동사 (~하러 가다)",
+                  "explain": "去(heoi3) 뒤에 동사를 붙이면 \"~하러 가다\"예요. 去食雪糕 = 아이스크림 먹으러 가다. 한국어와 달리 동사가 목적어 앞에 와요 (食 + 雪糕)."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "我要",
+                  "title": "要 (~주세요 / 원해요)",
+                  "explain": "要(jiu3)는 \"원하다\"인데 가게에서는 \"~주세요\"로 써요. 我要芒果雪糕 = 망고 아이스크림 주세요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "呢碗",
+                  "title": "呢 + 양사 + 명사 (이 ~)",
+                  "explain": "呢(ni1)는 \"이\", 碗(wun2)은 \"그릇\"을 세는 단위(양사)예요. 呢碗 = 이 한 그릇. 저것은 嗰碗(go2 wun2)이에요."
+                },
+                {
+                  "pattern": "好甜",
+                  "title": "好 + 형용사 (아주 ~하다)",
+                  "explain": "광둥어는 형용사 앞에 好(hou2)를 붙여서 \"아주 ~하다\"라고 해요. 係를 쓰지 않아요. 好甜 = 아주 달다."
+                },
+                {
+                  "pattern": "呀",
+                  "title": "문장 끝말 呀",
+                  "explain": "呀(aa3)를 문장 끝에 붙이면 말투가 부드럽고 감탄하는 느낌이 돼요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "请客",
+                  "title": "请客 (한턱내다)",
+                  "explain": "请客(ceng2 haak3)는 내가 돈을 내서 대접한다는 말이에요. 我请客 = 제가 살게요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "多谢",
+                  "title": "多谢(고마워요)와 唔该(부탁해요) 구분",
+                  "explain": "多谢(do1 ze6)는 선물·호의처럼 \"받은 것\"에 고마울 때 써요. 서비스를 받거나 부탁할 때는 唔该(m4 goi1)를 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "我哋",
+                  "title": "哋 (~들, 우리)",
+                  "explain": "哋(dei6)는 사람 뒤에 붙는 복수 표시예요. 我 → 我哋(우리). 佢 → 佢哋(그들)."
+                },
+                {
+                  "pattern": "都好开心",
+                  "title": "都 (둘 다, 모두)",
+                  "explain": "都(dou1)는 \"다/모두\"예요. 주어가 여럿일 때 동사·형용사 앞에 붙여요. 都好开心 = 다 기뻐요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "去 + 동사 = ~하러 가다 (去食雪糕), 동사가 목적어 앞에 와요",
+            "好 + 형용사 = 아주 ~하다 (好甜), 끝말 呀로 부드럽게",
+            "我哋 = 우리, 呢 + 양사 = 이 ~ (呢碗), 多谢(받은 것)와 唔该(부탁·서비스) 구분"
+          ],
+          "compare": [
+            {
+              "this": "今日",
+              "other": "今天"
+            },
+            {
+              "this": "食",
+              "other": "吃"
+            },
+            {
+              "this": "话",
+              "other": "说"
+            },
+            {
+              "this": "我哋",
+              "other": "我们"
+            },
+            {
+              "this": "呢",
+              "other": "这"
+            },
+            {
+              "this": "同",
+              "other": "和 / 跟"
+            },
+            {
+              "this": "多谢",
+              "other": "谢谢"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "presentation",
+          "reading": "/ˌprɛzənˈteɪʃən/",
+          "meaning": "발표",
+          "pos": "명사"
+        },
+        {
+          "id": "en-2",
+          "word": "prepare",
+          "reading": "/prɪˈpɛr/",
+          "meaning": "준비하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-3",
+          "word": "audience",
+          "reading": "/ˈɔːdiəns/",
+          "meaning": "청중",
+          "pos": "명사"
+        },
+        {
+          "id": "en-4",
+          "word": "agenda",
+          "reading": "/əˈdʒɛndə/",
+          "meaning": "안건, 회의 일정표",
+          "pos": "명사"
+        },
+        {
+          "id": "en-5",
+          "word": "handout",
+          "reading": "/ˈhændaʊt/",
+          "meaning": "배부 자료",
+          "pos": "명사"
+        },
+        {
+          "id": "en-6",
+          "word": "explain",
+          "reading": "/ɪkˈspleɪn/",
+          "meaning": "설명하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-7",
+          "word": "projector",
+          "reading": "/prəˈdʒɛktər/",
+          "meaning": "프로젝터",
+          "pos": "명사"
+        },
+        {
+          "id": "en-8",
+          "word": "attentive",
+          "reading": "/əˈtɛntɪv/",
+          "meaning": "주의 깊은",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-9",
+          "word": "clarify",
+          "reading": "/ˈklærəfaɪ/",
+          "meaning": "명확히 하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-10",
+          "word": "feedback",
+          "reading": "/ˈfiːdbæk/",
+          "meaning": "피드백, 의견",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "Describing a Meeting Photo",
+        "titleKo": "회의 사진 묘사하기",
+        "situation": "토익스피킹 사진 묘사 — 회의실 발표 장면",
+        "sentences": [
+          {
+            "text": "In this picture, a man is giving a presentation to a small audience.",
+            "ko": "이 사진에서 한 남자가 소규모 청중에게 발표를 하고 있어요.",
+            "uses": [
+              {
+                "wordId": "en-1",
+                "text": "presentation",
+                "start": 35,
+                "end": 47
+              },
+              {
+                "wordId": "en-3",
+                "text": "audience",
+                "start": 59,
+                "end": 67
+              }
+            ]
+          },
+          {
+            "text": "He looks well prepared, and a projector is showing the agenda on the wall.",
+            "ko": "그는 준비를 잘한 것처럼 보이고, 프로젝터가 벽에 안건을 보여 주고 있어요.",
+            "uses": [
+              {
+                "wordId": "en-2",
+                "text": "prepared",
+                "start": 14,
+                "end": 22
+              },
+              {
+                "wordId": "en-7",
+                "text": "projector",
+                "start": 30,
+                "end": 39
+              },
+              {
+                "wordId": "en-4",
+                "text": "agenda",
+                "start": 55,
+                "end": 61
+              }
+            ]
+          },
+          {
+            "text": "Each person has a handout on the table, so they can follow along easily.",
+            "ko": "테이블 위에 모두 배부 자료가 있어서 쉽게 따라갈 수 있어요.",
+            "uses": [
+              {
+                "wordId": "en-5",
+                "text": "handout",
+                "start": 18,
+                "end": 25
+              }
+            ]
+          },
+          {
+            "text": "Most people look attentive, and one woman is taking notes.",
+            "ko": "대부분 집중해서 듣고 있고, 한 여성은 필기를 하고 있어요.",
+            "uses": [
+              {
+                "wordId": "en-8",
+                "text": "attentive",
+                "start": 17,
+                "end": 26
+              }
+            ]
+          },
+          {
+            "text": "I think the speaker is trying to explain a new plan to his team.",
+            "ko": "발표자는 팀에게 새 계획을 설명하려는 것 같아요.",
+            "uses": [
+              {
+                "wordId": "en-6",
+                "text": "explain",
+                "start": 33,
+                "end": 40
+              }
+            ]
+          },
+          {
+            "text": "If someone has a question, he can clarify the point right away.",
+            "ko": "질문이 있으면 그는 바로 그 부분을 명확히 해 줄 수 있어요.",
+            "uses": [
+              {
+                "wordId": "en-9",
+                "text": "clarify",
+                "start": 34,
+                "end": 41
+              }
+            ]
+          },
+          {
+            "text": "At the end, he will probably ask for feedback and make some changes.",
+            "ko": "마지막에 그는 아마 의견을 구하고 몇 가지를 수정할 거예요.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "feedback",
+                "start": 37,
+                "end": 45
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "邀请",
+          "reading": "yāoqǐng",
+          "meaning": "초대하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-2",
+          "word": "材料",
+          "reading": "cáiliào",
+          "meaning": "재료",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-3",
+          "word": "熟练",
+          "reading": "shúliàn",
+          "meaning": "능숙하다",
+          "pos": "형용사"
+        },
+        {
+          "id": "zh-4",
+          "word": "步骤",
+          "reading": "bùzhòu",
+          "meaning": "순서, 단계",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-5",
+          "word": "厨房",
+          "reading": "chúfáng",
+          "meaning": "주방",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-6",
+          "word": "尝",
+          "reading": "cháng",
+          "meaning": "맛보다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-7",
+          "word": "味道",
+          "reading": "wèidào",
+          "meaning": "맛",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-8",
+          "word": "热闹",
+          "reading": "rènao",
+          "meaning": "북적이다, 떠들썩하다",
+          "pos": "형용사"
+        },
+        {
+          "id": "zh-9",
+          "word": "分享",
+          "reading": "fēnxiǎng",
+          "meaning": "나누다, 공유하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-10",
+          "word": "满足",
+          "reading": "mǎnzú",
+          "meaning": "만족하다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "请朋友来家里吃饭",
+        "titleKo": "친구들을 집에 초대해 식사하기",
+        "situation": "주말에 직접 요리해 친구들을 대접한 이야기",
+        "sentences": [
+          {
+            "text": "周末我邀请几个朋友来家里吃饭。",
+            "reading": "Zhōumò wǒ yāoqǐng jǐ gè péngyou lái jiālǐ chīfàn.",
+            "ko": "주말에 저는 친구 몇 명을 집에 초대해 식사를 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-1",
+                "text": "邀请",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "我先在网上找好做法，准备了需要的材料。",
+            "reading": "Wǒ xiān zài wǎngshàng zhǎohǎo zuòfǎ, zhǔnbèi le xūyào de cáiliào.",
+            "ko": "저는 먼저 인터넷에서 만드는 법을 찾고 필요한 재료를 준비했어요.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "材料",
+                "start": 16,
+                "end": 18
+              }
+            ]
+          },
+          {
+            "text": "因为不太熟练，我一步一步照着步骤做，在厨房忙了两个小时。",
+            "reading": "Yīnwèi bú tài shúliàn, wǒ yí bù yí bù zhàozhe bùzhòu zuò, zài chúfáng máng le liǎng gè xiǎoshí.",
+            "ko": "능숙하지 않아서 한 단계씩 순서대로 따라 하며 주방에서 두 시간이나 바빴어요.",
+            "uses": [
+              {
+                "wordId": "zh-3",
+                "text": "熟练",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "zh-4",
+                "text": "步骤",
+                "start": 14,
+                "end": 16
+              },
+              {
+                "wordId": "zh-5",
+                "text": "厨房",
+                "start": 19,
+                "end": 21
+              }
+            ]
+          },
+          {
+            "text": "朋友们先尝了一口，都说味道不错。",
+            "reading": "Péngyoumen xiān cháng le yì kǒu, dōu shuō wèidào búcuò.",
+            "ko": "친구들은 먼저 한 입 맛보고는 다들 맛이 괜찮다고 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-6",
+                "text": "尝",
+                "start": 4,
+                "end": 5
+              },
+              {
+                "wordId": "zh-7",
+                "text": "味道",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "大家一边吃一边聊天，气氛非常热闹，还分享了各自的旅行经历。",
+            "reading": "Dàjiā yìbiān chī yìbiān liáotiān, qìfēn fēicháng rènao, hái fēnxiǎng le gèzì de lǚxíng jīnglì.",
+            "ko": "모두 먹으면서 이야기를 나눴고 분위기가 아주 떠들썩했으며 각자의 여행 경험도 나눴어요.",
+            "uses": [
+              {
+                "wordId": "zh-8",
+                "text": "热闹",
+                "start": 14,
+                "end": 16
+              },
+              {
+                "wordId": "zh-9",
+                "text": "分享",
+                "start": 18,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "text": "看到大家吃得很开心，我觉得很满足。",
+            "reading": "Kàndào dàjiā chī de hěn kāixīn, wǒ juéde hěn mǎnzú.",
+            "ko": "다들 맛있게 먹는 것을 보니 저는 아주 만족스러웠어요.",
+            "uses": [
+              {
+                "wordId": "zh-10",
+                "text": "满足",
+                "start": 14,
+                "end": 16
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "いぬ",
+          "reading": "いぬ",
+          "meaning": "개",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-2",
+          "word": "さんぽ",
+          "reading": "さんぽ",
+          "meaning": "산책",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "あるく",
+          "reading": "あるく",
+          "meaning": "걷다",
+          "pos": "동사"
+        },
+        {
+          "id": "ja-4",
+          "word": "はな",
+          "reading": "はな",
+          "meaning": "꽃",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-5",
+          "word": "きれい",
+          "reading": "きれい",
+          "meaning": "예쁘다, 깨끗하다",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "いぬとさんぽ",
+        "titleKo": "개와 산책",
+        "situation": "일요일에 개와 공원을 산책하기",
+        "sentences": [
+          {
+            "text": "にちようびに、いぬとさんぽします。",
+            "reading": "にちようびに、いぬとさんぽします。",
+            "ko": "일요일에 개와 산책해요.",
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "いぬ",
+                "start": 7,
+                "end": 9
+              },
+              {
+                "wordId": "ja-2",
+                "text": "さんぽ",
+                "start": 10,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "いぬは、あるくのがすきです。",
+            "reading": "いぬは、あるくのがすきです。",
+            "ko": "개는 걷는 것을 좋아해요.",
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "いぬ",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ja-3",
+                "text": "あるく",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "こうえんにはながあります。",
+            "reading": "こうえんにはながあります。",
+            "ko": "공원에 꽃이 있어요.",
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "はな",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "はなはとてもきれいです。",
+            "reading": "はなはとてもきれいです。",
+            "ko": "꽃은 아주 예뻐요.",
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "はな",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ja-5",
+                "text": "きれい",
+                "start": 6,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "いぬもはなを見ます。",
+            "reading": "いぬもはなをみます。",
+            "ko": "개도 꽃을 봐요.",
+            "ruby": [
+              {
+                "t": "いぬもはなを"
+              },
+              {
+                "t": "見",
+                "r": "み"
+              },
+              {
+                "t": "ます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "いぬ",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ja-4",
+                "text": "はな",
+                "start": 3,
+                "end": 5
+              }
+            ]
+          },
+          {
+            "text": "さんぽはたのしいです。",
+            "reading": "さんぽはたのしいです。",
+            "ko": "산책은 즐거워요.",
+            "uses": [
+              {
+                "wordId": "ja-2",
+                "text": "さんぽ",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "にちようびに",
+                  "title": "に (~에, 때)",
+                  "explain": "「に」는 때(요일·시간)를 나타내요. にちようびに = 일요일에."
+                },
+                {
+                  "pattern": "いぬと",
+                  "title": "と (~와/과)",
+                  "explain": "「と」는 함께하는 상대를 나타내요. 「いぬ」と = 개와."
+                },
+                {
+                  "pattern": "さんぽします",
+                  "title": "さんぽ + します (산책해요)",
+                  "explain": "さんぽ(산책)에 「します」를 붙이면 \"~해요\"가 돼요. べんきょうします(공부해요)처럼 많은 말에 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "いぬは",
+                  "title": "は (~은/는)",
+                  "explain": "「は」는 이야기의 주제를 나타내요. 읽을 때는 「わ」라고 소리 내요. 「いぬは」 = 개는."
+                },
+                {
+                  "pattern": "あるくのがすきです",
+                  "title": "〜のがすきです (~하는 것을 좋아해요)",
+                  "explain": "동사 뒤에 「のが」를 붙이면 \"~하는 것을\"이 돼요. あるくのがすきです = 걷는 것을 좋아해요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "があります",
+                  "title": "〜があります (~이 있어요)",
+                  "explain": "물건·식물이 \"있다\"고 말할 때 써요. 「が」는 있는 것을 나타내요. はながあります = 꽃이 있어요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "とてもきれいです",
+                  "title": "とても (아주)",
+                  "explain": "「とても」는 \"아주\"예요. 형용사 앞에 붙여요. とてもきれいです = 아주 예뻐요. 「きれい」는 「です」를 붙여 정중하게 말해요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "いぬも",
+                  "title": "も (~도)",
+                  "explain": "「も」는 \"~도\"예요. 앞에 나온 것과 같을 때 「は」「が」 대신 써요. 「いぬも」 = 개도."
+                },
+                {
+                  "pattern": "はなを",
+                  "title": "を (~을/를)",
+                  "explain": "「を」는 동작의 대상을 나타내요. 「はなを」みます = 꽃을 봐요. 소리는 「お」와 같아요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "조사: に(때) / と(함께) / は(주제) / も(~도) / を(대상) / が(있는 것)",
+            "〜します・〜ます = 정중한 말, 〜です = ~예요, 〜があります = ~이 있어요",
+            "とても + 형용사 = 아주 ~해요, 동사 + のがすきです = ~하는 것을 좋아해요"
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "계좌",
+          "meaning": "어떤 사람의 돈을 은행에 넣고 빼도록 만든 곳",
+          "meaningZh": "账户",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "개설하다",
+          "meaning": "계좌나 가게 같은 것을 새로 만들다",
+          "meaningZh": "开设；开立",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-3",
+          "word": "통장",
+          "meaning": "은행에 넣고 뺀 돈이 적힌 작은 책",
+          "meaningZh": "存折",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-4",
+          "word": "비밀번호",
+          "meaning": "나만 알아야 하는 숫자나 글자",
+          "meaningZh": "密码",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-5",
+          "word": "적금",
+          "meaning": "일정한 돈을 정해진 기간 동안 모으는 저축",
+          "meaningZh": "零存整取（定期储蓄）",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-6",
+          "word": "이자",
+          "meaning": "은행에 돈을 맡기고 더 받는 돈",
+          "meaningZh": "利息",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-7",
+          "word": "잔액",
+          "meaning": "통장에 남아 있는 돈",
+          "meaningZh": "余额",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-8",
+          "word": "송금하다",
+          "meaning": "다른 사람에게 돈을 보내다",
+          "meaningZh": "汇款",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-9",
+          "word": "한도",
+          "meaning": "넘을 수 없는 정해진 양",
+          "meaningZh": "限额",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-10",
+          "word": "인출하다",
+          "meaning": "통장에서 돈을 꺼내다",
+          "meaningZh": "取（款）；提取",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "은행에서 계좌 만들기",
+        "titleZh": "在银行开户",
+        "situation": "새 직장에 들어간 뒤 은행에서 계좌를 만들고 저축을 계획하기",
+        "sentences": [
+          {
+            "text": "새 직장에서 월급을 받기 위해서 은행에 가서 계좌를 개설했어요.",
+            "zh": "为了在新公司领工资，我去银行开了账户。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "계좌",
+                "start": 25,
+                "end": 27
+              },
+              {
+                "wordId": "ko-2",
+                "text": "개설했어요",
+                "start": 29,
+                "end": 34
+              }
+            ]
+          },
+          {
+            "text": "직원이 통장을 만들어 주면서 비밀번호는 다른 사람에게 알려 주면 안 된다고 말했어요.",
+            "zh": "职员帮我办存折时说，密码绝对不能告诉别人。",
+            "uses": [
+              {
+                "wordId": "ko-3",
+                "text": "통장",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "ko-4",
+                "text": "비밀번호",
+                "start": 16,
+                "end": 20
+              }
+            ]
+          },
+          {
+            "text": "매달 월급의 일부를 적금에 넣으면 이자를 더 받을 수 있을 텐데, 한꺼번에 많이 넣기에는 부담스러웠어요.",
+            "zh": "如果每月把一部分工资存入零存整取，本可以多拿些利息，但一下子存很多让我有负担。",
+            "uses": [
+              {
+                "wordId": "ko-5",
+                "text": "적금",
+                "start": 11,
+                "end": 13
+              },
+              {
+                "wordId": "ko-6",
+                "text": "이자",
+                "start": 19,
+                "end": 21
+              }
+            ]
+          },
+          {
+            "text": "그런데 잔액을 확인하다 보니 생각보다 여유가 있어서 조금씩 넣기로 했어요.",
+            "zh": "不过查看余额后发现比想象的宽裕，所以决定一点一点地存。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "잔액",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "가족에게 생활비를 송금하려고 했는데 하루에 보낼 수 있는 한도가 정해져 있었어요.",
+            "zh": "我想给家人汇生活费，可是每天能汇的限额是固定的。",
+            "uses": [
+              {
+                "wordId": "ko-8",
+                "text": "송금하려고",
+                "start": 10,
+                "end": 15
+              },
+              {
+                "wordId": "ko-9",
+                "text": "한도",
+                "start": 32,
+                "end": 34
+              }
+            ]
+          },
+          {
+            "text": "급할 때 돈을 인출할 수 있게 일부는 통장에 남겨 두었어요.",
+            "zh": "为了急用时能取钱，我把一部分钱留在了存折里。",
+            "uses": [
+              {
+                "wordId": "ko-10",
+                "text": "인출할",
+                "start": 8,
+                "end": 11
+              },
+              {
+                "wordId": "ko-3",
+                "text": "통장",
+                "start": 21,
+                "end": 23
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "받기 위해서",
+                  "title": "-기 위해서（为了……）",
+                  "explain": "表示目的，“为了做某事”。动词词干加 -기 위해서，后面写为此做的行动。“월급을 받기 위해서”＝为了领工资。名词用“-을/를 위해서”。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "알려 주면 안 된다고",
+                  "title": "-(으)면 안 되다（不可以……）+ -다고 말하다",
+                  "explain": "“-(으)면 안 되다”表示禁止，“不可以……”。后面加“-다고 말하다”是转述别人说的话：直接说“알려 주면 안 돼요”，转述成“안 된다고 말했어요”。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "있을 텐데",
+                  "title": "-(으)ㄹ 텐데（本应该……，可是……）",
+                  "explain": "表示推测，并引出和预期相反或需要考虑的情况。“더 받을 수 있을 텐데”＝本可以多拿，（可是……）。后面常接遗憾、担心或建议。"
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "확인하다 보니",
+                  "title": "-다 보니（做着做着发现……）",
+                  "explain": "表示做某事的过程中，发现了新的情况或结果。“잔액을 확인하다 보니”＝查看余额时才发现。后面不能接命令句。"
+                },
+                {
+                  "pattern": "넣기로 했어요",
+                  "title": "-기로 하다（决定……）",
+                  "explain": "表示决定做某事。“조금씩 넣기로 했어요”＝决定一点一点地存。现在的决定用“-기로 해요”，已定的计划用“-기로 했어요”。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "송금하려고 했는데",
+                  "title": "-(으)려고 하다 + -는데",
+                  "explain": "“-(으)려고 하다”表示打算做某事；“-는데”交代背景后，引出相反或意外的情况。“송금하려고 했는데 한도가 있었어요”＝本想汇款，可是有限额。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "表示目的和决定：-기 위해서（为了）、-기로 하다（决定）。",
+            "表示发现与推测：-다 보니（做着做着发现）、-(으)ㄹ 텐데（本应该……）。",
+            "转述与计划：-다고 말하다（转述）、-(으)려고 하다（打算）。"
+          ]
+        }
+      }
+    }
+  }
+}

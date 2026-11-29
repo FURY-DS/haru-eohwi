@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "status": "ready",
+  "generatedAt": "2026-11-30T08:47:44+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "水果",
+          "reading": "seoi2 gwo2",
+          "meaning": "과일",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "苹果",
+          "reading": "ping4 gwo2",
+          "meaning": "사과",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "橙",
+          "reading": "caang2",
+          "meaning": "오렌지",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-4",
+          "word": "平",
+          "reading": "peng4",
+          "meaning": "싸다",
+          "pos": "형용사"
+        },
+        {
+          "id": "yue-5",
+          "word": "袋",
+          "reading": "doi2",
+          "meaning": "봉지, 가방",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "买水果",
+        "titleKo": "과일 사기",
+        "situation": "시장에서 과일을 사고 계산하기",
+        "sentences": [
+          {
+            "text": "我去街市买水果。",
+            "reading": "ngo5 heoi3 gaai1 si5 maai5 seoi2 gwo2.",
+            "ko": "저는 시장에 과일을 사러 가요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "水果",
+                "start": 5,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "呢度嘅苹果好平。",
+            "reading": "ni1 dou6 ge3 ping4 gwo2 hou2 peng4.",
+            "ko": "여기 사과는 아주 싸요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "苹果",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "yue-4",
+                "text": "平",
+                "start": 6,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "我要三个苹果同一个橙。",
+            "reading": "ngo5 jiu3 saam1 go3 ping4 gwo2 tung4 jat1 go3 caang2.",
+            "ko": "저는 사과 세 개랑 오렌지 한 개 주세요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "苹果",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "yue-3",
+                "text": "橙",
+                "start": 9,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "text": "老板话：「要唔要袋呀？」",
+            "reading": "lou5 baan2 waa6: \"jiu3 m4 jiu3 doi2 aa3?\"",
+            "ko": "사장님이 \"봉지 필요해요?\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "袋",
+                "start": 8,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "我话：「唔使，唔该。」",
+            "reading": "ngo5 waa6: \"m4 sai2, m4 goi1.\"",
+            "ko": "저는 \"필요 없어요, 감사합니다\"라고 말해요.",
+            "uses": []
+          },
+          {
+            "text": "呢啲水果好靚，我好开心。",
+            "reading": "ni1 dit1 seoi2 gwo2 hou2 leng3, ngo5 hou2 hoi1 sam1.",
+            "ko": "이 과일들은 아주 예뻐서 저는 기뻐요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "水果",
+                "start": 2,
+                "end": 4
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "去街市买水果",
+                  "title": "去 + 장소 + 동사 (~하러 가다)",
+                  "explain": "去(가다) 뒤에 장소와 동사를 붙이면 \"~하러 가다\"예요. 去街市买水果 = 시장에 과일 사러 가다. 동사(买)가 목적어(水果) 앞에 와요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "呢度嘅苹果",
+                  "title": "嘅 (~의)",
+                  "explain": "嘅(ge3)는 \"~의\"예요. 呢度嘅苹果 = 여기 사과. 앞말이 뒷말을 꾸며 줘요."
+                },
+                {
+                  "pattern": "好平",
+                  "title": "好 + 형용사 (아주 ~하다)",
+                  "explain": "형용사 앞에 好를 붙이면 \"아주 ~하다\"예요. 係(이다)는 필요 없어요. 好平 = 아주 싸다."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "三个苹果",
+                  "title": "수 + 양사 + 명사",
+                  "explain": "个(go3)는 물건을 세는 말(양사)이에요. 三个苹果 = 사과 세 개. 一个橙 = 오렌지 한 개."
+                },
+                {
+                  "pattern": "同",
+                  "title": "同 (~와/과)",
+                  "explain": "同(tung4)은 \"~와/과\"예요. 苹果同橙 = 사과와 오렌지. 말할 때 자주 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "要唔要袋",
+                  "title": "A唔A (~할래요?)",
+                  "explain": "要 + 唔 + 要로 물어보면 \"필요해요?\"예요. 동사를 두 번 쓰고 가운데에 唔을 넣어요."
+                },
+                {
+                  "pattern": "呀",
+                  "title": "문장 끝말 呀",
+                  "explain": "呀(aa3)를 끝에 붙이면 말투가 부드러운 질문이 돼요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "唔使",
+                  "title": "唔使 (~할 필요 없다)",
+                  "explain": "唔使(m4 sai2)는 \"필요 없어요\"예요. 거절할 때 쓰고, 뒤에 唔该를 붙이면 공손해요."
+                },
+                {
+                  "pattern": "唔该",
+                  "title": "唔该 (감사합니다 / 부탁합니다)",
+                  "explain": "唔该(m4 goi1)는 상대가 해 준 일이나 부탁에 쓰는 말이에요."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "呢啲水果",
+                  "title": "呢啲 (이 ~들)",
+                  "explain": "呢(이) + 啲(여러 개를 가리키는 말)로 \"이 ~들\"이에요. 呢啲水果 = 이 과일들."
+                },
+                {
+                  "pattern": "好靚",
+                  "title": "靚 (예쁘다)",
+                  "explain": "靚(leng3)는 \"예쁘다, 멋지다\"예요. 사람과 물건 모두에 써요. 好靚 = 아주 예뻐요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "去 + 장소 + 동사 = ~하러 가다 (去街市买水果), 형용사 앞에는 好 (好平)",
+            "수 + 양사 + 명사: 三个苹果 / 嘅 = ~의 / 同 = ~와",
+            "거절은 唔使, 고마움·부탁은 唔该. 끝말 呀로 부드러운 질문"
+          ],
+          "compare": [
+            {
+              "this": "呢",
+              "other": "这"
+            },
+            {
+              "this": "话",
+              "other": "说"
+            },
+            {
+              "this": "同",
+              "other": "和"
+            },
+            {
+              "this": "嘅",
+              "other": "的"
+            },
+            {
+              "this": "好平",
+              "other": "很便宜"
+            },
+            {
+              "this": "唔使",
+              "other": "不用"
+            },
+            {
+              "this": "要唔要",
+              "other": "要不要"
+            },
+            {
+              "this": "好靚",
+              "other": "很漂亮"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "itinerary",
+          "reading": "/aɪˈtɪnəˌrɛri/",
+          "meaning": "여행 일정표",
+          "pos": "명사"
+        },
+        {
+          "id": "en-2",
+          "word": "reserve",
+          "reading": "/rɪˈzɜːrv/",
+          "meaning": "예약하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-3",
+          "word": "accommodation",
+          "reading": "/əˌkɑːməˈdeɪʃən/",
+          "meaning": "숙소",
+          "pos": "명사"
+        },
+        {
+          "id": "en-4",
+          "word": "expense",
+          "reading": "/ɪkˈspɛns/",
+          "meaning": "비용, 경비",
+          "pos": "명사"
+        },
+        {
+          "id": "en-5",
+          "word": "reimburse",
+          "reading": "/ˌriːɪmˈbɜːrs/",
+          "meaning": "비용을 환급해 주다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-6",
+          "word": "receipt",
+          "reading": "/rɪˈsiːt/",
+          "meaning": "영수증",
+          "pos": "명사"
+        },
+        {
+          "id": "en-7",
+          "word": "convenient",
+          "reading": "/kənˈviːniənt/",
+          "meaning": "편리한",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-8",
+          "word": "alternative",
+          "reading": "/ɔːlˈtɜːrnətɪv/",
+          "meaning": "대안, 대체의",
+          "pos": "명사/형용사"
+        },
+        {
+          "id": "en-9",
+          "word": "recommend",
+          "reading": "/ˌrɛkəˈmɛnd/",
+          "meaning": "추천하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-10",
+          "word": "departure",
+          "reading": "/dɪˈpɑːrtʃər/",
+          "meaning": "출발",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "Preparing for a Business Trip",
+        "titleKo": "출장 준비",
+        "situation": "토익스피킹 말하기 — 출장 준비 상황 설명",
+        "sentences": [
+          {
+            "text": "Next week I will visit a client in Busan, so I checked my itinerary this morning.",
+            "ko": "다음 주에 부산에 있는 고객을 방문할 예정이라서 오늘 아침에 일정표를 확인했어요.",
+            "uses": [
+              {
+                "wordId": "en-1",
+                "text": "itinerary",
+                "start": 58,
+                "end": 67
+              }
+            ]
+          },
+          {
+            "text": "My departure is early on Monday, and I already reserved a train seat online.",
+            "ko": "출발은 월요일 이른 아침이고, 이미 온라인으로 기차 좌석을 예약했어요.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "departure",
+                "start": 3,
+                "end": 12
+              },
+              {
+                "wordId": "en-2",
+                "text": "reserved",
+                "start": 47,
+                "end": 55
+              }
+            ]
+          },
+          {
+            "text": "The hotel near the station is the most convenient accommodation, but it was full.",
+            "ko": "역 근처 호텔이 가장 편리한 숙소이지만 만실이었어요.",
+            "uses": [
+              {
+                "wordId": "en-7",
+                "text": "convenient",
+                "start": 39,
+                "end": 49
+              },
+              {
+                "wordId": "en-3",
+                "text": "accommodation",
+                "start": 50,
+                "end": 63
+              }
+            ]
+          },
+          {
+            "text": "My colleague recommended an alternative hotel, and it is cheaper.",
+            "ko": "동료가 다른 대안 호텔을 추천해 줬는데 더 저렴해요.",
+            "uses": [
+              {
+                "wordId": "en-9",
+                "text": "recommended",
+                "start": 13,
+                "end": 24
+              },
+              {
+                "wordId": "en-8",
+                "text": "alternative",
+                "start": 28,
+                "end": 39
+              }
+            ]
+          },
+          {
+            "text": "The company will reimburse every expense if I keep the receipt.",
+            "ko": "영수증을 보관하면 회사가 모든 비용을 환급해 줄 거예요.",
+            "uses": [
+              {
+                "wordId": "en-5",
+                "text": "reimburse",
+                "start": 17,
+                "end": 26
+              },
+              {
+                "wordId": "en-4",
+                "text": "expense",
+                "start": 33,
+                "end": 40
+              },
+              {
+                "wordId": "en-6",
+                "text": "receipt",
+                "start": 55,
+                "end": 62
+              }
+            ]
+          },
+          {
+            "text": "So I will keep every receipt and send the report right after the trip.",
+            "ko": "그래서 모든 영수증을 보관하고 출장 직후에 보고서를 보낼 거예요.",
+            "uses": [
+              {
+                "wordId": "en-6",
+                "text": "receipt",
+                "start": 21,
+                "end": 28
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "故障",
+          "reading": "gùzhàng",
+          "meaning": "고장",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-2",
+          "word": "维修",
+          "reading": "wéixiū",
+          "meaning": "수리하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-3",
+          "word": "检查",
+          "reading": "jiǎnchá",
+          "meaning": "검사하다, 점검하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-4",
+          "word": "耽误",
+          "reading": "dānwu",
+          "meaning": "지체하다, 그르치다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-5",
+          "word": "免费",
+          "reading": "miǎnfèi",
+          "meaning": "무료로 하다, 무료",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-6",
+          "word": "麻烦",
+          "reading": "máfan",
+          "meaning": "번거롭다, 귀찮다",
+          "pos": "형용사"
+        },
+        {
+          "id": "zh-7",
+          "word": "估计",
+          "reading": "gūjì",
+          "meaning": "추측하다, 예상하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-8",
+          "word": "及时",
+          "reading": "jíshí",
+          "meaning": "제때에, 즉시",
+          "pos": "부사"
+        },
+        {
+          "id": "zh-9",
+          "word": "零件",
+          "reading": "língjiàn",
+          "meaning": "부품",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-10",
+          "word": "担心",
+          "reading": "dānxīn",
+          "meaning": "걱정하다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "手机坏了",
+        "titleKo": "휴대폰이 고장 났어요",
+        "situation": "휴대폰이 고장 나서 수리점에 간 이야기",
+        "sentences": [
+          {
+            "text": "昨天我的手机突然出现了故障，屏幕一直黑着。",
+            "reading": "Zuótiān wǒ de shǒujī tūrán chūxiàn le gùzhàng, píngmù yìzhí hēi zhe.",
+            "ko": "어제 제 휴대폰에 갑자기 고장이 생겨서 화면이 계속 꺼져 있었어요.",
+            "uses": [
+              {
+                "wordId": "zh-1",
+                "text": "故障",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "我很担心，因为明天有一个重要的会议，不能耽误工作。",
+            "reading": "Wǒ hěn dānxīn, yīnwèi míngtiān yǒu yí gè zhòngyào de huìyì, bù néng dānwu gōngzuò.",
+            "ko": "내일 중요한 회의가 있어서 일에 지장이 생기면 안 되니 걱정이 됐어요.",
+            "uses": [
+              {
+                "wordId": "zh-10",
+                "text": "担心",
+                "start": 2,
+                "end": 4
+              },
+              {
+                "wordId": "zh-4",
+                "text": "耽误",
+                "start": 20,
+                "end": 22
+              }
+            ]
+          },
+          {
+            "text": "下班后，我赶紧去了附近的维修店。",
+            "reading": "Xiàbān hòu, wǒ gǎnjǐn qù le fùjìn de wéixiū diàn.",
+            "ko": "퇴근 후에 서둘러 근처 수리점에 갔어요.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "维修",
+                "start": 12,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "text": "师傅先检查了一遍，说可能需要换一个零件。",
+            "reading": "Shīfu xiān jiǎnchá le yí biàn, shuō kěnéng xūyào huàn yí gè língjiàn.",
+            "ko": "기사님이 먼저 한 번 점검하고는 부품 하나를 교체해야 할 것 같다고 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-3",
+                "text": "检查",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "zh-9",
+                "text": "零件",
+                "start": 17,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "text": "他估计两天就能修好，而且因为还在保修期内，所以是免费的。",
+            "reading": "Tā gūjì liǎng tiān jiù néng xiū hǎo, érqiě yīnwèi hái zài bǎoxiū qī nèi, suǒyǐ shì miǎnfèi de.",
+            "ko": "이틀이면 고칠 수 있을 것 같고, 아직 보증 기간 안이라 무료라고 했어요.",
+            "uses": [
+              {
+                "wordId": "zh-7",
+                "text": "估计",
+                "start": 1,
+                "end": 3
+              },
+              {
+                "wordId": "zh-5",
+                "text": "免费",
+                "start": 24,
+                "end": 26
+              }
+            ]
+          },
+          {
+            "text": "虽然有点麻烦，但我很满意，因为问题及时得到了解决。",
+            "reading": "Suīrán yǒudiǎn máfan, dàn wǒ hěn mǎnyì, yīnwèi wèntí jíshí dédào le jiějué.",
+            "ko": "조금 번거롭긴 했지만 문제가 제때 해결되어서 만족했어요.",
+            "uses": [
+              {
+                "wordId": "zh-6",
+                "text": "麻烦",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "zh-8",
+                "text": "及时",
+                "start": 17,
+                "end": 19
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "コンビニ",
+          "reading": "コンビニ",
+          "meaning": "편의점",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-2",
+          "word": "パン",
+          "reading": "パン",
+          "meaning": "빵",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "ジュース",
+          "reading": "ジュース",
+          "meaning": "주스",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-4",
+          "word": "百円",
+          "reading": "ひゃくえん",
+          "meaning": "100엔",
+          "pos": "명사",
+          "ruby": [
+            {
+              "t": "百円",
+              "r": "ひゃくえん"
+            }
+          ]
+        },
+        {
+          "id": "ja-5",
+          "word": "ふくろ",
+          "reading": "ふくろ",
+          "meaning": "봉지",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "コンビニで",
+        "titleKo": "편의점에서",
+        "situation": "편의점에서 물건 사기",
+        "sentences": [
+          {
+            "text": "コンビニにいきます。",
+            "reading": "コンビニにいきます。",
+            "ko": "편의점에 가요.",
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "コンビニ",
+                "start": 0,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "text": "パンとジュースをください。",
+            "reading": "パンとジュースをください。",
+            "ko": "빵과 주스를 주세요.",
+            "uses": [
+              {
+                "wordId": "ja-2",
+                "text": "パン",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ja-3",
+                "text": "ジュース",
+                "start": 3,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "ぜんぶでいくらですか。",
+            "reading": "ぜんぶでいくらですか。",
+            "ko": "전부 해서 얼마예요?",
+            "uses": []
+          },
+          {
+            "text": "ぜんぶで百円です。",
+            "reading": "ぜんぶでひゃくえんです。",
+            "ko": "전부 해서 100엔이에요.",
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "百円",
+                "start": 4,
+                "end": 6
+              }
+            ],
+            "ruby": [
+              {
+                "t": "ぜんぶで"
+              },
+              {
+                "t": "百円",
+                "r": "ひゃくえん"
+              },
+              {
+                "t": "です。"
+              }
+            ]
+          },
+          {
+            "text": "ふくろをください。",
+            "reading": "ふくろをください。",
+            "ko": "봉지를 주세요.",
+            "uses": [
+              {
+                "wordId": "ja-5",
+                "text": "ふくろ",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "text": "ありがとうございます。",
+            "reading": "ありがとうございます。",
+            "ko": "감사합니다.",
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "コンビニに",
+                  "title": "に (~에, 가는 곳)",
+                  "explain": "「に」는 가는 곳을 나타내요. コンビニに = 편의점에. コンビニ는 가타카나로 쓰는 외래어예요."
+                },
+                {
+                  "pattern": "いきます",
+                  "title": "〜ます (정중한 말투)",
+                  "explain": "「いく」(가다)에 ます를 붙인 정중한 말이에요. いきます = 가요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "パンとジュース",
+                  "title": "と (~와/과)",
+                  "explain": "「と」는 둘을 이어 줘요. パンとジュース = 빵과 주스."
+                },
+                {
+                  "pattern": "をください",
+                  "title": "〜をください (~을 주세요)",
+                  "explain": "물건을 달라고 할 때 쓰는 기본 표현이에요. 「を」는 달라는 물건 뒤에 붙어요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "いくらですか",
+                  "title": "いくら (얼마)",
+                  "explain": "가격을 물을 때 써요. 끝의 「か」가 질문을 만들어요. ぜんぶで = 전부 해서."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "百円です",
+                  "title": "〜です (~예요)",
+                  "explain": "「です」는 정중하게 말하는 끝말이에요. 수 뒤에 えん을 붙이면 돈을 세요. ひゃくえん = 100엔."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "ふくろをください",
+                  "title": "ふくろ (봉지)",
+                  "explain": "가게에서 봉지가 필요할 때 이렇게 말해요. をください로 물건을 달라고 해요."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "ありがとうございます",
+                  "title": "ありがとうございます (감사합니다)",
+                  "explain": "고마울 때 하는 정중한 인사예요. 「ありがとう」보다 정중해요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "조사: に(가는 곳) / を(대상) / と(~와)",
+            "말투: 〜ます(가요) / 〜です(~예요) / 〜ですか(~예요?)",
+            "〜をください = ~주세요. いくら = 얼마. 외래어는 가타카나로 써요."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "이웃",
+          "meaning": "가까이에 사는 사람이나 집",
+          "meaningZh": "邻居",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "층간소음",
+          "meaning": "위층이나 아래층에서 나는 시끄러운 소리",
+          "meaningZh": "层间噪音；楼上楼下传来的噪音",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-3",
+          "word": "불편하다",
+          "meaning": "몸이나 마음이 편하지 않다",
+          "meaningZh": "不便；不舒服",
+          "pos": "형용사"
+        },
+        {
+          "id": "ko-4",
+          "word": "항의하다",
+          "meaning": "마음에 들지 않는 일에 대해 강하게 말하다",
+          "meaningZh": "抗议；投诉",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-5",
+          "word": "관리사무소",
+          "meaning": "아파트 같은 건물을 관리하는 사무실",
+          "meaningZh": "物业管理处",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-6",
+          "word": "양해",
+          "meaning": "사정을 이해하고 받아들여 주는 것",
+          "meaningZh": "谅解；体谅",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-7",
+          "word": "사과하다",
+          "meaning": "잘못을 인정하고 미안하다고 말하다",
+          "meaningZh": "道歉",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-8",
+          "word": "자제하다",
+          "meaning": "하고 싶은 것을 참고 하지 않다",
+          "meaningZh": "克制；节制",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-9",
+          "word": "배려하다",
+          "meaning": "다른 사람을 생각해서 도와주거나 신경 쓰다",
+          "meaningZh": "体谅；关怀",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-10",
+          "word": "협조하다",
+          "meaning": "어떤 일이 잘되도록 힘을 모아 돕다",
+          "meaningZh": "配合；协助",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "층간소음 문제",
+        "titleZh": "层间噪音问题",
+        "situation": "윗집 소음 때문에 이웃과 이야기한 일",
+        "sentences": [
+          {
+            "text": "얼마 전부터 윗집에서 나는 층간소음 때문에 잠을 잘 수가 없어서 많이 불편했어요.",
+            "zh": "从不久前开始，因为楼上传来的层间噪音，我没法睡觉，感到非常不便。",
+            "uses": [
+              {
+                "wordId": "ko-2",
+                "text": "층간소음",
+                "start": 15,
+                "end": 19
+              },
+              {
+                "wordId": "ko-3",
+                "text": "불편했어요",
+                "start": 39,
+                "end": 44
+              }
+            ]
+          },
+          {
+            "text": "처음에는 이웃에게 직접 항의하기가 부담스러워서 관리사무소에 먼저 전화를 했어요.",
+            "zh": "起初觉得直接向邻居投诉有负担，所以先给物业管理处打了电话。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "이웃",
+                "start": 5,
+                "end": 7
+              },
+              {
+                "wordId": "ko-4",
+                "text": "항의하기가",
+                "start": 13,
+                "end": 18
+              },
+              {
+                "wordId": "ko-5",
+                "text": "관리사무소",
+                "start": 26,
+                "end": 31
+              }
+            ]
+          },
+          {
+            "text": "관리사무소 직원은 제 사정을 듣고 윗집에 양해를 구하겠다고 했어요.",
+            "zh": "管理处的职员听了我的情况后，说会去向楼上请求谅解。",
+            "uses": [
+              {
+                "wordId": "ko-5",
+                "text": "관리사무소",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "wordId": "ko-6",
+                "text": "양해",
+                "start": 23,
+                "end": 25
+              }
+            ]
+          },
+          {
+            "text": "그날 저녁에 윗집 사람이 직접 찾아와서 많이 힘드셨을 텐데 죄송하다며 사과했어요.",
+            "zh": "当天晚上楼上的人亲自上门，说我一定很辛苦，并为此道了歉。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "사과했어요",
+                "start": 39,
+                "end": 44
+              }
+            ]
+          },
+          {
+            "text": "저도 이웃끼리 서로 배려해야 한다고 생각해서 괜찮다고 말했어요.",
+            "zh": "我也认为邻居之间应该互相体谅，所以说了没关系。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "이웃",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "ko-9",
+                "text": "배려해야",
+                "start": 11,
+                "end": 15
+              }
+            ]
+          },
+          {
+            "text": "그 뒤로 윗집에서는 밤늦게 뛰는 것을 자제하고, 저도 필요하면 서로 협조하기로 했어요.",
+            "zh": "此后楼上不再在深夜跑动，我们也约定有需要时互相配合。",
+            "uses": [
+              {
+                "wordId": "ko-8",
+                "text": "자제하고",
+                "start": 21,
+                "end": 25
+              },
+              {
+                "wordId": "ko-10",
+                "text": "협조하기로",
+                "start": 38,
+                "end": 43
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "수가 없어서",
+                  "title": "-(으)ㄹ 수가 없다（没法……）",
+                  "explain": "表示做不到某事，比“-(으)ㄹ 수 없다”语气更强，带有无奈。“잘 수가 없어서”＝因为没法睡。后面常接 -아/어서 说明结果。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "항의하기가",
+                  "title": "-기가 부담스럽다/어렵다（做……有负担）",
+                  "explain": "动词词干加 -기，变成名词，再接 가 和形容词。“항의하기가 부담스러워서”＝因为投诉让人有负担。注意不要写成“항의하는 것이”，两者都对，-기가 更口语。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "구하겠다고 했어요",
+                  "title": "-겠다고 하다（说要……）",
+                  "explain": "转述别人的意志或计划。直接说“양해를 구하겠습니다”，转述为“구하겠다고 했어요”（他说会请求谅解）。-겠- 表示意志。"
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "힘드셨을 텐데",
+                  "title": "-(으)ㄹ 텐데（想必……，不过……）",
+                  "explain": "表示推测，并带出对比或同情的话。“힘드셨을 텐데”＝您想必很辛苦（所以……）。‘-(으)시-’是对对方的尊敬，注意不要用在自己身上。"
+                },
+                {
+                  "pattern": "죄송하다며",
+                  "title": "-다며（说着……并……）",
+                  "explain": "“-다고 하며”的缩略，表示一边说前面的话，一边做后面的事。“죄송하다며 사과했어요”＝说着抱歉并道了歉。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "배려해야 한다고",
+                  "title": "-아/어야 하다 + -다고 생각하다",
+                  "explain": "“-아/어야 하다”表示应该。“-다고 생각하다”表示“认为……”，引用自己的想法。“배려해야 한다고 생각해서”＝认为应该体谅，所以……。"
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "협조하기로 했어요",
+                  "title": "-기로 하다（决定/约定……）",
+                  "explain": "表示决定或约定做某事。“협조하기로 했어요”＝约好要互相配合。否定说“-지 않기로 했어요”。"
+                },
+                {
+                  "pattern": "필요하면",
+                  "title": "-(으)면（如果……）",
+                  "explain": "表示条件或假设。“필요하면”＝如果需要的话。有收音用 -으면，如“먹으면”。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "表示原因和无奈：-(으)ㄹ 수가 없다、-기가 부담스럽다（因为……没法/有负担）。",
+            "转述与想法：-겠다고 하다（说要……）、-(으)ㄹ 텐데（想必……）、-다고 생각하다。",
+            "约定与条件：-기로 하다（决定做……）、-(으)면（如果……）。"
+          ]
+        }
+      }
+    }
+  }
+}

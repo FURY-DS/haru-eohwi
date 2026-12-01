@@ -1,0 +1,1122 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "status": "ready",
+  "generatedAt": "2026-12-02T08:48:30+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "巴士",
+          "reading": "baa1 si2",
+          "meaning": "버스",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "公园",
+          "reading": "gung1 jyun2",
+          "meaning": "공원",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "行",
+          "reading": "haang4",
+          "meaning": "걷다",
+          "pos": "동사"
+        },
+        {
+          "id": "yue-4",
+          "word": "热",
+          "reading": "jit6",
+          "meaning": "덥다",
+          "pos": "형용사"
+        },
+        {
+          "id": "yue-5",
+          "word": "水",
+          "reading": "seoi2",
+          "meaning": "물",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "去公园",
+        "titleKo": "공원에 가요",
+        "situation": "친구와 버스를 타고 공원에 가서 물을 사 마시는 날",
+        "sentences": [
+          {
+            "text": "今日我哋搭巴士去公园。",
+            "reading": "gam1 jat6 ngo5 dei6 daap3 baa1 si2 heoi3 gung1 jyun2.",
+            "ko": "오늘 우리는 버스를 타고 공원에 가요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "巴士",
+                "start": 5,
+                "end": 7
+              },
+              {
+                "wordId": "yue-2",
+                "text": "公园",
+                "start": 8,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "text": "公园好大，我哋行咗好耐。",
+            "reading": "gung1 jyun2 hou2 daai6, ngo5 dei6 haang4 zo2 hou2 noi6.",
+            "ko": "공원이 아주 커서 우리는 오래 걸었어요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "公园",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "yue-3",
+                "text": "行",
+                "start": 7,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "text": "今日好热呀！",
+            "reading": "gam1 jat6 hou2 jit6 aa3!",
+            "ko": "오늘 정말 덥네요!",
+            "uses": [
+              {
+                "wordId": "yue-4",
+                "text": "热",
+                "start": 3,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "text": "我想饮水。",
+            "reading": "ngo5 soeng2 jam2 seoi2.",
+            "ko": "저는 물을 마시고 싶어요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "水",
+                "start": 3,
+                "end": 4
+              }
+            ]
+          },
+          {
+            "text": "我哋买咗两支水。",
+            "reading": "ngo5 dei6 maai5 zo2 loeng5 zi1 seoi2.",
+            "ko": "우리는 물 두 병을 샀어요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "水",
+                "start": 6,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "饮完水，我哋好开心。",
+            "reading": "jam2 jyun4 seoi2, ngo5 dei6 hou2 hoi1 sam1.",
+            "ko": "물을 다 마시고 우리는 아주 기뻐요.",
+            "uses": [
+              {
+                "wordId": "yue-5",
+                "text": "水",
+                "start": 2,
+                "end": 3
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "我哋",
+                  "title": "我 + 哋 (우리)",
+                  "explain": "我(나) 뒤에 哋을 붙이면 \"우리\"가 돼요. 我哋 = 우리. 佢哋(그들), 你哋(너희)도 같은 방식이에요."
+                },
+                {
+                  "pattern": "搭巴士去公园",
+                  "title": "搭 + 탈것 + 去 + 장소",
+                  "explain": "搭(타다) 뒤에 탈것을 쓰고, 去(가다) 뒤에 장소를 써요. 搭巴士去公园 = 버스를 타고 공원에 가다. 동사가 목적어 앞에 와요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "好大",
+                  "title": "好 + 형용사 (아주 ~하다)",
+                  "explain": "광둥어는 형용사 앞에 好를 붙여요. 係(이다)는 필요 없어요. 好大 = 아주 크다."
+                },
+                {
+                  "pattern": "行咗好耐",
+                  "title": "동사 + 咗 (~했다)",
+                  "explain": "동사 뒤에 咗를 붙이면 끝난 일이에요. 行咗 = 걸었다. 好耐 = 오래. 行咗好耐 = 오래 걸었다."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "好热呀",
+                  "title": "끝말 呀",
+                  "explain": "문장 끝의 呀(aa3)는 느낌을 부드럽게 해요. 好热呀 = 정말 덥네요. 感叹이나 질문을 부드럽게 할 때 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "想饮水",
+                  "title": "想 + 동사 (~하고 싶다)",
+                  "explain": "想(soeng2) 뒤에 동사를 붙이면 \"~하고 싶다\"예요. 想饮水 = 물을 마시고 싶다. 我想饮水 = 저는 물 마시고 싶어요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "两支水",
+                  "title": "수 + 양사 + 명사",
+                  "explain": "수를 셀 때는 수 + 양사 + 명사 순서예요. 병은 양사 支를 써요. 两支水 = 물 두 병."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "搭巴士去公园: 搭 + 탈것 + 去 + 장소, 동사가 목적어 앞에 와요",
+            "好 + 형용사 = 아주 ~하다 (好大, 好热), 동사 + 咗 = ~했다 (行咗)",
+            "想 + 동사 = ~하고 싶다 (想饮水), 수 + 양사 + 명사 (两支水), 끝말 呀"
+          ],
+          "compare": [
+            {
+              "this": "今日",
+              "other": "今天"
+            },
+            {
+              "this": "我哋",
+              "other": "我们"
+            },
+            {
+              "this": "咗",
+              "other": "了"
+            },
+            {
+              "this": "好热",
+              "other": "很热"
+            },
+            {
+              "this": "好耐",
+              "other": "很久"
+            },
+            {
+              "this": "饮水",
+              "other": "喝水"
+            },
+            {
+              "this": "行",
+              "other": "走"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "lobby",
+          "reading": "/ˈlɑːbi/",
+          "meaning": "로비",
+          "pos": "명사"
+        },
+        {
+          "id": "en-2",
+          "word": "reception",
+          "reading": "/rɪˈsɛpʃən/",
+          "meaning": "접수처, 프런트",
+          "pos": "명사"
+        },
+        {
+          "id": "en-3",
+          "word": "available",
+          "reading": "/əˈveɪləbəl/",
+          "meaning": "이용할 수 있는",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-4",
+          "word": "complaint",
+          "reading": "/kəmˈpleɪnt/",
+          "meaning": "불만, 항의",
+          "pos": "명사"
+        },
+        {
+          "id": "en-5",
+          "word": "apologize",
+          "reading": "/əˈpɑːləˌdʒaɪz/",
+          "meaning": "사과하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-6",
+          "word": "compensate",
+          "reading": "/ˈkɑːmpənˌseɪt/",
+          "meaning": "보상하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-7",
+          "word": "inconvenience",
+          "reading": "/ˌɪnkənˈviːnjəns/",
+          "meaning": "불편",
+          "pos": "명사"
+        },
+        {
+          "id": "en-8",
+          "word": "upgrade",
+          "reading": "/ˈʌpˌɡreɪd/",
+          "meaning": "(객실 등급) 업그레이드",
+          "pos": "명사"
+        },
+        {
+          "id": "en-9",
+          "word": "policy",
+          "reading": "/ˈpɑːləsi/",
+          "meaning": "방침, 정책",
+          "pos": "명사"
+        },
+        {
+          "id": "en-10",
+          "word": "satisfied",
+          "reading": "/ˈsætɪsˌfaɪd/",
+          "meaning": "만족한",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "A Problem at the Hotel",
+        "titleKo": "호텔에서 생긴 문제",
+        "situation": "호텔에서 겪은 문제와 직원의 대응을 말하는 토익스피킹 답변",
+        "sentences": [
+          {
+            "text": "Last weekend, I stayed at a hotel, and I waited in the lobby for my room.",
+            "ko": "지난 주말에 저는 호텔에 묵었는데, 로비에서 방을 기다렸어요.",
+            "uses": [
+              {
+                "wordId": "en-1",
+                "text": "lobby",
+                "start": 55,
+                "end": 60
+              }
+            ]
+          },
+          {
+            "text": "The reception desk told me that my room was not available yet.",
+            "ko": "프런트에서 제 방을 아직 쓸 수 없다고 말했어요.",
+            "uses": [
+              {
+                "wordId": "en-2",
+                "text": "reception",
+                "start": 4,
+                "end": 13
+              },
+              {
+                "wordId": "en-3",
+                "text": "available",
+                "start": 48,
+                "end": 57
+              }
+            ]
+          },
+          {
+            "text": "I had a complaint about the long wait, but the staff apologized right away.",
+            "ko": "긴 대기에 불만이 있었지만, 직원이 바로 사과했어요.",
+            "uses": [
+              {
+                "wordId": "en-4",
+                "text": "complaint",
+                "start": 8,
+                "end": 17
+              },
+              {
+                "wordId": "en-5",
+                "text": "apologized",
+                "start": 53,
+                "end": 63
+              }
+            ]
+          },
+          {
+            "text": "They wanted to compensate me for the inconvenience.",
+            "ko": "그들은 불편에 대해 저에게 보상하고 싶어 했어요.",
+            "uses": [
+              {
+                "wordId": "en-6",
+                "text": "compensate",
+                "start": 15,
+                "end": 25
+              },
+              {
+                "wordId": "en-7",
+                "text": "inconvenience",
+                "start": 37,
+                "end": 50
+              }
+            ]
+          },
+          {
+            "text": "So the hotel gave me a free upgrade to a bigger room.",
+            "ko": "그래서 호텔은 더 큰 방으로 무료 업그레이드를 해 주었어요.",
+            "uses": [
+              {
+                "wordId": "en-8",
+                "text": "upgrade",
+                "start": 28,
+                "end": 35
+              }
+            ]
+          },
+          {
+            "text": "I think that is a good policy, because customers feel respected.",
+            "ko": "고객이 존중받는다고 느끼기 때문에 저는 그것이 좋은 방침이라고 생각해요.",
+            "uses": [
+              {
+                "wordId": "en-9",
+                "text": "policy",
+                "start": 23,
+                "end": 29
+              }
+            ]
+          },
+          {
+            "text": "In the end, I was very satisfied with the hotel.",
+            "ko": "결국 저는 그 호텔에 매우 만족했어요.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "satisfied",
+                "start": 23,
+                "end": 32
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "出差",
+          "reading": "chūchāi",
+          "meaning": "출장 가다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-2",
+          "word": "预订",
+          "reading": "yùdìng",
+          "meaning": "예약하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-3",
+          "word": "航班",
+          "reading": "hángbān",
+          "meaning": "항공편",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-4",
+          "word": "行李",
+          "reading": "xíngli",
+          "meaning": "짐, 수하물",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-5",
+          "word": "手续",
+          "reading": "shǒuxù",
+          "meaning": "수속, 절차",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-6",
+          "word": "登机",
+          "reading": "dēngjī",
+          "meaning": "탑승하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-7",
+          "word": "会议",
+          "reading": "huìyì",
+          "meaning": "회의",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-8",
+          "word": "安排",
+          "reading": "ānpái",
+          "meaning": "마련하다, 준비하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-9",
+          "word": "报销",
+          "reading": "bàoxiāo",
+          "meaning": "(비용을) 정산하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-10",
+          "word": "提醒",
+          "reading": "tíxǐng",
+          "meaning": "일깨워 주다",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "去上海出差",
+        "titleKo": "상하이 출장",
+        "situation": "출장 준비부터 돌아온 뒤 정산까지 이어지는 이야기",
+        "sentences": [
+          {
+            "text": "下周我要去上海出差，参加一个重要的会议。",
+            "reading": "xià zhōu wǒ yào qù Shànghǎi chūchāi, cānjiā yí gè zhòngyào de huìyì.",
+            "ko": "다음 주에 저는 상하이로 출장 가서 중요한 회의에 참석해요.",
+            "uses": [
+              {
+                "wordId": "zh-1",
+                "text": "出差",
+                "start": 7,
+                "end": 9
+              },
+              {
+                "wordId": "zh-7",
+                "text": "会议",
+                "start": 17,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "text": "公司帮我预订了周一早上的航班。",
+            "reading": "gōngsī bāng wǒ yùdìng le zhōu yī zǎoshang de hángbān.",
+            "ko": "회사가 월요일 아침 항공편을 예약해 주었어요.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "预订",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "zh-3",
+                "text": "航班",
+                "start": 12,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "text": "秘书提前提醒我，要带好行李和身份证。",
+            "reading": "mìshū tíqián tíxǐng wǒ, yào dài hǎo xíngli hé shēnfènzhèng.",
+            "ko": "비서가 미리 짐과 신분증을 잘 챙기라고 일깨워 주었어요.",
+            "uses": [
+              {
+                "wordId": "zh-10",
+                "text": "提醒",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "zh-4",
+                "text": "行李",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "到了机场，我先办理了登机手续。",
+            "reading": "dào le jīchǎng, wǒ xiān bànlǐ le dēngjī shǒuxù.",
+            "ko": "공항에 도착해서 저는 먼저 탑승 수속을 밟았어요.",
+            "uses": [
+              {
+                "wordId": "zh-6",
+                "text": "登机",
+                "start": 10,
+                "end": 12
+              },
+              {
+                "wordId": "zh-5",
+                "text": "手续",
+                "start": 12,
+                "end": 14
+              }
+            ]
+          },
+          {
+            "text": "会议结束后，公司会安排司机送我去酒店。",
+            "reading": "huìyì jiéshù hòu, gōngsī huì ānpái sījī sòng wǒ qù jiǔdiàn.",
+            "ko": "회의가 끝난 뒤 회사가 기사를 마련해 저를 호텔까지 데려다줄 거예요.",
+            "uses": [
+              {
+                "wordId": "zh-7",
+                "text": "会议",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "zh-8",
+                "text": "安排",
+                "start": 9,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "text": "回来以后，我还要把发票交给财务，申请报销。",
+            "reading": "huílái yǐhòu, wǒ hái yào bǎ fāpiào jiāo gěi cáiwù, shēnqǐng bàoxiāo.",
+            "ko": "돌아온 뒤에는 영수증을 재무팀에 내고 비용 정산을 신청해야 해요.",
+            "uses": [
+              {
+                "wordId": "zh-9",
+                "text": "报销",
+                "start": 18,
+                "end": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "友だち",
+          "reading": "ともだち",
+          "meaning": "친구",
+          "pos": "명사",
+          "ruby": [
+            {
+              "t": "友",
+              "r": "とも"
+            },
+            {
+              "t": "だち"
+            }
+          ]
+        },
+        {
+          "id": "ja-2",
+          "word": "えいが",
+          "reading": "えいが",
+          "meaning": "영화",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "かう",
+          "reading": "かう",
+          "meaning": "사다",
+          "pos": "동사"
+        },
+        {
+          "id": "ja-4",
+          "word": "チケット",
+          "reading": "チケット",
+          "meaning": "표, 티켓",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-5",
+          "word": "おもしろい",
+          "reading": "おもしろい",
+          "meaning": "재미있다",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "友だちと映画",
+        "titleKo": "친구와 영화",
+        "situation": "친구와 영화를 보러 가서 표를 사는 하루",
+        "sentences": [
+          {
+            "text": "きょう、友だちとでかけます。",
+            "reading": "きょう、ともだちとでかけます。",
+            "ko": "오늘 친구와 외출해요.",
+            "ruby": [
+              {
+                "t": "きょう、"
+              },
+              {
+                "t": "友",
+                "r": "とも"
+              },
+              {
+                "t": "だちとでかけます。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "友だち",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "えいがのチケットをかいます。",
+            "reading": "えいがのチケットをかいます。",
+            "ko": "영화 표를 사요.",
+            "uses": [
+              {
+                "wordId": "ja-2",
+                "text": "えいが",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "wordId": "ja-4",
+                "text": "チケット",
+                "start": 4,
+                "end": 8
+              },
+              {
+                "wordId": "ja-3",
+                "text": "かい",
+                "start": 9,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "text": "おもしろいえいがです。",
+            "reading": "おもしろいえいがです。",
+            "ko": "재미있는 영화예요.",
+            "uses": [
+              {
+                "wordId": "ja-5",
+                "text": "おもしろい",
+                "start": 0,
+                "end": 5
+              },
+              {
+                "wordId": "ja-2",
+                "text": "えいが",
+                "start": 5,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "text": "友だちもうれしいです。",
+            "reading": "ともだちもうれしいです。",
+            "ko": "친구도 기뻐요.",
+            "ruby": [
+              {
+                "t": "友",
+                "r": "とも"
+              },
+              {
+                "t": "だちもうれしいです。"
+              }
+            ],
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "友だち",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "text": "またいっしょに見たいです。",
+            "reading": "またいっしょにみたいです。",
+            "ko": "또 같이 보고 싶어요.",
+            "ruby": [
+              {
+                "t": "またいっしょに"
+              },
+              {
+                "t": "見",
+                "r": "み"
+              },
+              {
+                "t": "たいです。"
+              }
+            ],
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "友だちと",
+                  "title": "と (~와, 함께)",
+                  "explain": "「と」는 함께하는 사람을 나타내요. ともだちと = 친구와. 「でかけます」는 「でかける」(외출하다)의 ます형이에요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "えいがのチケット",
+                  "title": "の (~의)",
+                  "explain": "「の」는 두 명사를 이어서 \"~의\"라는 뜻이에요. えいがのチケット = 영화 표."
+                },
+                {
+                  "pattern": "チケットをかいます",
+                  "title": "を + ます (~을 해요)",
+                  "explain": "「を」는 목적어 뒤에 붙어요. 「かう」(사다)를 ます형으로 하면 かいます(사요)예요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "おもしろいえいがです",
+                  "title": "い형용사 + 명사 + です",
+                  "explain": "「おもしろい」(재미있다)는 명사 앞에 그대로 붙어요. おもしろいえいが = 재미있는 영화. 끝에 です를 붙이면 정중해요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "友だちも",
+                  "title": "も (~도)",
+                  "explain": "「も」는 \"~도\"라는 뜻이에요. ともだちも = 친구도. 「は」나 「が」 대신 써요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "見たいです",
+                  "title": "ます형 + たい (~하고 싶다)",
+                  "explain": "「みる」(보다)의 ます형 「み」에 「たい」를 붙이면 \"보고 싶다\"예요. みたいです = 보고 싶어요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "と(~와), の(~의), も(~도)는 명사 뒤에 붙는 작은 말이에요",
+            "を는 목적어 표시, 동사는 ~ます로 정중하게 (かいます)",
+            "い형용사는 명사 앞에 그대로, ~たい는 \"~하고 싶다\""
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "분리배출",
+          "meaning": "쓰레기를 종류별로 나누어서 버리는 것",
+          "meaningZh": "垃圾分类投放",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "재활용",
+          "meaning": "쓴 물건을 다시 쓰거나 새 물건으로 만드는 것",
+          "meaningZh": "回收再利用",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-3",
+          "word": "배출하다",
+          "meaning": "쓰레기 같은 것을 밖으로 내놓다",
+          "meaningZh": "排放；投放（垃圾）",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-4",
+          "word": "규정",
+          "meaning": "사람들이 지켜야 하는 규칙",
+          "meaningZh": "规定",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-5",
+          "word": "요일",
+          "meaning": "월요일, 화요일처럼 한 주의 각 날",
+          "meaningZh": "星期几",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-6",
+          "word": "수거하다",
+          "meaning": "쓰레기나 물건을 거두어 가져가다",
+          "meaningZh": "收取；清运",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-7",
+          "word": "지정하다",
+          "meaning": "어떤 것을 정해서 가리키다",
+          "meaningZh": "指定",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-8",
+          "word": "대형",
+          "meaning": "크기가 큰 것",
+          "meaningZh": "大型",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-9",
+          "word": "부착하다",
+          "meaning": "어떤 물건을 다른 물건에 붙이다",
+          "meaningZh": "粘贴；附着",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-10",
+          "word": "폐기물",
+          "meaning": "쓸모가 없어서 버리는 물건",
+          "meaningZh": "废弃物",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "쓰레기 분리배출",
+        "titleZh": "垃圾分类投放",
+        "situation": "이사 온 동네의 쓰레기 분리배출 규정을 배우는 이야기",
+        "sentences": [
+          {
+            "text": "이사 온 지 얼마 안 되어서 이 동네의 분리배출 규정을 잘 몰랐어요.",
+            "zh": "搬来没多久，我不太了解这个小区的垃圾分类投放规定。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "분리배출",
+                "start": 22,
+                "end": 26
+              },
+              {
+                "wordId": "ko-4",
+                "text": "규정",
+                "start": 27,
+                "end": 29
+              }
+            ]
+          },
+          {
+            "text": "관리사무소 직원은 쓰레기를 아무 때나 배출하면 안 되고 지정한 요일에만 내놓아야 한다고 설명해 주었어요.",
+            "zh": "物业人员解释说，不能随时乱扔垃圾，只能在指定的日子投放。",
+            "uses": [
+              {
+                "wordId": "ko-3",
+                "text": "배출하면",
+                "start": 21,
+                "end": 25
+              },
+              {
+                "wordId": "ko-7",
+                "text": "지정한",
+                "start": 31,
+                "end": 34
+              },
+              {
+                "wordId": "ko-5",
+                "text": "요일",
+                "start": 35,
+                "end": 37
+              }
+            ]
+          },
+          {
+            "text": "재활용품은 종류별로 나누어서 깨끗하게 씻은 채로 버려야 해요.",
+            "zh": "可回收物要按种类分好，并且洗干净后再扔。",
+            "uses": [
+              {
+                "wordId": "ko-2",
+                "text": "재활용",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "text": "그리고 냉장고나 책상 같은 대형 폐기물은 스티커를 부착해야 수거해 간다고 해요.",
+            "zh": "另外，像冰箱、桌子这样的大件废弃物，要贴上贴纸，他们才会来收走。",
+            "uses": [
+              {
+                "wordId": "ko-8",
+                "text": "대형",
+                "start": 15,
+                "end": 17
+              },
+              {
+                "wordId": "ko-10",
+                "text": "폐기물",
+                "start": 18,
+                "end": 21
+              },
+              {
+                "wordId": "ko-9",
+                "text": "부착해야",
+                "start": 28,
+                "end": 32
+              },
+              {
+                "wordId": "ko-6",
+                "text": "수거해",
+                "start": 33,
+                "end": 36
+              }
+            ]
+          },
+          {
+            "text": "쓰레기를 잘못 내놓으면 수거하지 않을 뿐만 아니라 벌금도 낼 수 있어서 조심하려고 해요.",
+            "zh": "如果垃圾投放错了，不仅不会被收走，还可能被罚款，所以我打算小心一点。",
+            "uses": [
+              {
+                "wordId": "ko-6",
+                "text": "수거하지",
+                "start": 13,
+                "end": 17
+              }
+            ]
+          },
+          {
+            "text": "저도 이웃에게 피해를 주지 않도록 규정을 꼼꼼히 지키기로 했어요.",
+            "zh": "为了不给邻居添麻烦，我决定认真遵守规定。",
+            "uses": [
+              {
+                "wordId": "ko-4",
+                "text": "규정",
+                "start": 19,
+                "end": 21
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "온 지 얼마 안 되어서",
+                  "title": "-(으)ㄴ 지 얼마 안 되다（……没多久）",
+                  "explain": "表示做完某事后时间不长。“이사 온 지 얼마 안 되어서”＝搬来没多久，所以……。动词用过去式 -(으)ㄴ 加 지。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "배출하면 안 되고",
+                  "title": "-(으)면 안 되다（不可以……）",
+                  "explain": "表示禁止。“배출하면 안 되고”＝不可以投放。后面的 -고 连接下一个内容。注意不要说成“-면 못 해요”。"
+                },
+                {
+                  "pattern": "내놓아야 한다고",
+                  "title": "-아/어야 하다 + -다고（转述）",
+                  "explain": "“-아/어야 하다”表示必须。“-다고 설명하다”是转述别人说的话：说是必须在指定日子拿出来。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "씻은 채로",
+                  "title": "-(으)ㄴ 채로（保持……的状态）",
+                  "explain": "表示保持前面动作完成后的状态，不变。“씻은 채로”＝洗过（之后保持洗好的状态）。常和 버리다、가다 等搭配。"
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "부착해야 수거해 간다고",
+                  "title": "-아/어야（只有……才）",
+                  "explain": "“-아/어야”表示必须先满足前面的条件，后面才成立。“스티커를 부착해야 수거해 간다”＝只有贴上贴纸才会收走。-다고 해요 表示听别人说的。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "않을 뿐만 아니라",
+                  "title": "-(으)ㄹ 뿐만 아니라（不仅……而且……）",
+                  "explain": "表示不仅前面，后面还有更多。“수거하지 않을 뿐만 아니라 벌금도”＝不仅不收，还有罚款。前后内容的方向通常相同。"
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "주지 않도록",
+                  "title": "-도록（为了不……、以便……）",
+                  "explain": "表示目的或结果。“주지 않도록”＝为了不给（添麻烦）。和 -기 위해서 相近，但更常用于希望出现的状态。"
+                },
+                {
+                  "pattern": "지키기로 했어요",
+                  "title": "-기로 하다（决定……）",
+                  "explain": "表示决定或约定做某事。“지키기로 했어요”＝决定遵守。否定说“-지 않기로 했어요”。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "时间与状态：-(으)ㄴ 지 얼마 안 되다（刚……不久）、-(으)ㄴ 채로（保持……状态）。",
+            "禁止与条件：-(으)면 안 되다（不可以）、-아/어야（只有……才）、-다고（转述）。",
+            "递进与目的：-(으)ㄹ 뿐만 아니라（不仅……）、-도록（为了不……）、-기로 하다（决定）。"
+          ]
+        }
+      }
+    }
+  }
+}

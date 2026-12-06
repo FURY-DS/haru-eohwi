@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:48:33.841Z",
+  "updatedAt": "2026-12-06T23:48:06.422Z",
   "days": {
     "2026-10-02": {
       "status": "ready"
@@ -72,6 +72,10 @@
       "status": "ready"
     },
     "2026-12-02": {
+      "status": "ready",
+      "warnings": 1
+    },
+    "2026-12-07": {
       "status": "ready",
       "warnings": 1
     }

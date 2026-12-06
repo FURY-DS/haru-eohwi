@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "status": "ready",
+  "generatedAt": "2026-12-07T08:48:02+09:00",
+  "sets": {
+    "yue": {
+      "lang": "yue",
+      "level": "완전 초급",
+      "words": [
+        {
+          "id": "yue-1",
+          "word": "屋企",
+          "reading": "nguk1 kei2",
+          "meaning": "집",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-2",
+          "word": "早餐",
+          "reading": "zou2 caan1",
+          "meaning": "아침 식사",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-3",
+          "word": "白粥",
+          "reading": "baak6 zuk1",
+          "meaning": "흰죽",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-4",
+          "word": "鸡蛋",
+          "reading": "gai1 daan2",
+          "meaning": "달걀",
+          "pos": "명사"
+        },
+        {
+          "id": "yue-5",
+          "word": "好食",
+          "reading": "hou2 sik6",
+          "meaning": "맛있다 (먹기 좋다)",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "喺屋企食早餐",
+        "titleKo": "집에서 아침 먹기",
+        "situation": "일요일 아침, 집에서 엄마와 아침을 먹는 장면",
+        "sentences": [
+          {
+            "text": "今日我喺屋企食早餐。",
+            "reading": "gam1 jat6 ngo5 hai2 nguk1 kei2 sik6 zou2 caan1.",
+            "ko": "오늘 저는 집에서 아침을 먹어요.",
+            "uses": [
+              {
+                "wordId": "yue-1",
+                "text": "屋企",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "yue-2",
+                "text": "早餐",
+                "start": 7,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "阿妈煮咗白粥。",
+            "reading": "aa3 maa1 zyu2 zo2 baak6 zuk1.",
+            "ko": "엄마가 흰죽을 끓였어요.",
+            "uses": [
+              {
+                "wordId": "yue-3",
+                "text": "白粥",
+                "start": 4,
+                "end": 6
+              }
+            ]
+          },
+          {
+            "text": "我仲食咗两只鸡蛋。",
+            "reading": "ngo5 zung6 sik6 zo2 loeng5 zek3 gai1 daan2.",
+            "ko": "저는 달걀도 두 개 먹었어요.",
+            "uses": [
+              {
+                "wordId": "yue-4",
+                "text": "鸡蛋",
+                "start": 6,
+                "end": 8
+              }
+            ]
+          },
+          {
+            "text": "白粥好热，我慢慢食。",
+            "reading": "baak6 zuk1 hou2 jit6, ngo5 maan6 maan2 sik6.",
+            "ko": "흰죽이 뜨거워서 저는 천천히 먹어요.",
+            "uses": [
+              {
+                "wordId": "yue-3",
+                "text": "白粥",
+                "start": 0,
+                "end": 2
+              }
+            ]
+          },
+          {
+            "text": "我话：「呢个早餐好食！」",
+            "reading": "ngo5 waa6: \"ni1 go3 zou2 caan1 hou2 sik6!\"",
+            "ko": "저는 \"이 아침 식사 맛있어요!\"라고 말해요.",
+            "uses": [
+              {
+                "wordId": "yue-2",
+                "text": "早餐",
+                "start": 6,
+                "end": 8
+              },
+              {
+                "wordId": "yue-5",
+                "text": "好食",
+                "start": 8,
+                "end": 10
+              }
+            ]
+          },
+          {
+            "text": "阿妈好开心。",
+            "reading": "aa3 maa1 hou2 hoi1 sam1.",
+            "ko": "엄마가 아주 기뻐해요.",
+            "uses": []
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "喺屋企",
+                  "title": "喺 + 장소 (~에서)",
+                  "explain": "喺(hai2) 뒤에 장소를 붙이면 \"~에서/~에\"예요. 喺屋企 = 집에서. 동작(食早餐)은 장소 뒤에 와요: 我喺屋企食早餐."
+                },
+                {
+                  "pattern": "食早餐",
+                  "title": "食 + 음식 (~을 먹다)",
+                  "explain": "광둥어는 \"먹다\"를 食(sik6)라고 해요. 동사가 목적어 앞에 오는 것은 한국어와 달리 食 + 早餐 순서예요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "煮咗",
+                  "title": "동사 + 咗 (~했다)",
+                  "explain": "동사 뒤에 咗(zo2)를 붙이면 동작이 끝났다는 뜻이에요. 煮咗白粥 = 흰죽을 끓였다."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "仲",
+                  "title": "仲 (또, 더, 아직)",
+                  "explain": "仲(zung6)은 \"게다가/또\"의 느낌이에요. 我仲食咗… = 저는 또 …도 먹었어요."
+                },
+                {
+                  "pattern": "两只鸡蛋",
+                  "title": "수 + 양사 + 명사",
+                  "explain": "숫자와 명사 사이에 양사를 넣어요. 달걀은 只(zek3)를 써서 两只鸡蛋 = 달걀 두 개예요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "好热",
+                  "title": "好 + 형용사 (아주 ~하다)",
+                  "explain": "好(hou2) 뒤에 형용사를 바로 붙이면 \"아주 ~하다\"예요. 係(이다)를 넣지 않아요: 白粥好热."
+                },
+                {
+                  "pattern": "慢慢食",
+                  "title": "慢慢 + 동사 (천천히 ~하다)",
+                  "explain": "慢慢(maan6 maan2)은 \"천천히\"예요. 동사 앞에 놓아요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "话",
+                  "title": "话 (말하다)",
+                  "explain": "话(waa6)는 \"말하다\"예요. 뒤에 말한 내용이 와요."
+                },
+                {
+                  "pattern": "好食",
+                  "title": "好 + 동사 (~하기 좋다)",
+                  "explain": "好食(hou2 sik6)는 \"먹기 좋다 = 맛있다\"는 뜻이에요. 好饮(마시기 좋다)처럼 응용할 수 있어요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "장소는 喺(~에서)를 쓰고 동사가 목적어 앞에 와요: 喺屋企食早餐.",
+            "동사 뒤 咗는 \"~했다\", 好 뒤에는 係 없이 바로 형용사를 써요.",
+            "양사를 꼭 쓰고(两只鸡蛋), 好食는 \"맛있다\"예요."
+          ],
+          "compare": [
+            {
+              "this": "喺",
+              "other": "在"
+            },
+            {
+              "this": "食",
+              "other": "吃"
+            },
+            {
+              "this": "煮咗",
+              "other": "煮了"
+            },
+            {
+              "this": "仲",
+              "other": "还"
+            },
+            {
+              "this": "话",
+              "other": "说"
+            },
+            {
+              "this": "好食",
+              "other": "好吃"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "lang": "en",
+      "level": "토익스피킹 대비",
+      "words": [
+        {
+          "id": "en-1",
+          "word": "purchase",
+          "reading": "/ˈpɜːrtʃəs/",
+          "meaning": "구매, 구입하다",
+          "pos": "명사/동사"
+        },
+        {
+          "id": "en-2",
+          "word": "compare",
+          "reading": "/kəmˈper/",
+          "meaning": "비교하다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-3",
+          "word": "delivery",
+          "reading": "/dɪˈlɪvəri/",
+          "meaning": "배송",
+          "pos": "명사"
+        },
+        {
+          "id": "en-4",
+          "word": "refund",
+          "reading": "/ˈriːfʌnd/",
+          "meaning": "환불",
+          "pos": "명사"
+        },
+        {
+          "id": "en-5",
+          "word": "damaged",
+          "reading": "/ˈdæmɪdʒd/",
+          "meaning": "손상된, 파손된",
+          "pos": "형용사"
+        },
+        {
+          "id": "en-6",
+          "word": "quality",
+          "reading": "/ˈkwɑːləti/",
+          "meaning": "품질",
+          "pos": "명사"
+        },
+        {
+          "id": "en-7",
+          "word": "customer",
+          "reading": "/ˈkʌstəmər/",
+          "meaning": "고객",
+          "pos": "명사"
+        },
+        {
+          "id": "en-8",
+          "word": "discount",
+          "reading": "/ˈdɪskaʊnt/",
+          "meaning": "할인",
+          "pos": "명사"
+        },
+        {
+          "id": "en-9",
+          "word": "trust",
+          "reading": "/trʌst/",
+          "meaning": "신뢰하다, 믿다",
+          "pos": "동사"
+        },
+        {
+          "id": "en-10",
+          "word": "brand",
+          "reading": "/brænd/",
+          "meaning": "브랜드, 상표",
+          "pos": "명사"
+        }
+      ],
+      "passage": {
+        "title": "Shopping Online",
+        "titleKo": "온라인 쇼핑",
+        "situation": "매장 쇼핑과 온라인 쇼핑 중 어느 쪽이 좋은지 의견 말하기",
+        "sentences": [
+          {
+            "text": "I think shopping online is better than going to a store.",
+            "ko": "저는 매장에 가는 것보다 온라인 쇼핑이 더 낫다고 생각합니다.",
+            "uses": []
+          },
+          {
+            "text": "First, I can compare prices on different websites before I make a purchase.",
+            "ko": "첫째, 구매하기 전에 여러 웹사이트에서 가격을 비교할 수 있습니다.",
+            "uses": [
+              {
+                "wordId": "en-2",
+                "text": "compare",
+                "start": 13,
+                "end": 20
+              },
+              {
+                "wordId": "en-1",
+                "text": "purchase",
+                "start": 66,
+                "end": 74
+              }
+            ]
+          },
+          {
+            "text": "Second, many brands offer a big discount for online customers.",
+            "ko": "둘째, 많은 브랜드가 온라인 고객에게 큰 할인을 제공합니다.",
+            "uses": [
+              {
+                "wordId": "en-10",
+                "text": "brands",
+                "start": 13,
+                "end": 19
+              },
+              {
+                "wordId": "en-8",
+                "text": "discount",
+                "start": 32,
+                "end": 40
+              },
+              {
+                "wordId": "en-7",
+                "text": "customers",
+                "start": 52,
+                "end": 61
+              }
+            ]
+          },
+          {
+            "text": "The delivery is usually fast, and I can track my package.",
+            "ko": "배송은 보통 빠르고, 제 택배를 추적할 수 있습니다.",
+            "uses": [
+              {
+                "wordId": "en-3",
+                "text": "delivery",
+                "start": 4,
+                "end": 12
+              }
+            ]
+          },
+          {
+            "text": "Of course, sometimes the item arrives damaged, or the quality is lower than I expected.",
+            "ko": "물론 가끔 물건이 파손된 채로 도착하거나 품질이 기대보다 낮습니다.",
+            "uses": [
+              {
+                "wordId": "en-5",
+                "text": "damaged",
+                "start": 38,
+                "end": 45
+              },
+              {
+                "wordId": "en-6",
+                "text": "quality",
+                "start": 54,
+                "end": 61
+              }
+            ]
+          },
+          {
+            "text": "In that case, a good company will give me a refund, so I still trust online stores.",
+            "ko": "그런 경우에는 좋은 회사가 환불해 주기 때문에 저는 여전히 온라인 상점을 신뢰합니다.",
+            "uses": [
+              {
+                "wordId": "en-4",
+                "text": "refund",
+                "start": 44,
+                "end": 50
+              },
+              {
+                "wordId": "en-9",
+                "text": "trust",
+                "start": 63,
+                "end": 68
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "zh": {
+      "lang": "zh",
+      "level": "HSK 4~6급",
+      "hskStandard": "HSK 2.0 (6급제) 기준 4~6급 어휘",
+      "words": [
+        {
+          "id": "zh-1",
+          "word": "搬家",
+          "reading": "bānjiā",
+          "meaning": "이사하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-2",
+          "word": "合同",
+          "reading": "hétong",
+          "meaning": "계약서",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-3",
+          "word": "房租",
+          "reading": "fángzū",
+          "meaning": "집세, 월세",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-4",
+          "word": "装修",
+          "reading": "zhuāngxiū",
+          "meaning": "인테리어(하다)",
+          "pos": "명사/동사"
+        },
+        {
+          "id": "zh-5",
+          "word": "家具",
+          "reading": "jiājù",
+          "meaning": "가구",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-6",
+          "word": "整理",
+          "reading": "zhěnglǐ",
+          "meaning": "정리하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-7",
+          "word": "打扫",
+          "reading": "dǎsǎo",
+          "meaning": "청소하다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-8",
+          "word": "邻居",
+          "reading": "línjū",
+          "meaning": "이웃",
+          "pos": "명사"
+        },
+        {
+          "id": "zh-9",
+          "word": "拜访",
+          "reading": "bàifǎng",
+          "meaning": "방문하다, 찾아뵙다",
+          "pos": "동사"
+        },
+        {
+          "id": "zh-10",
+          "word": "满意",
+          "reading": "mǎnyì",
+          "meaning": "만족하다",
+          "pos": "형용사"
+        }
+      ],
+      "passage": {
+        "title": "搬家的一天",
+        "titleKo": "이사하는 날",
+        "situation": "새 집으로 이사하는 날의 하루",
+        "sentences": [
+          {
+            "text": "上个星期，我和房东签了新的合同。",
+            "reading": "shàng ge xīngqī, wǒ hé fángdōng qiān le xīn de hétong.",
+            "ko": "지난주에 저는 집주인과 새 계약서에 서명했습니다.",
+            "uses": [
+              {
+                "wordId": "zh-2",
+                "text": "合同",
+                "start": 13,
+                "end": 15
+              }
+            ]
+          },
+          {
+            "text": "这套房子的房租不贵，装修也很不错。",
+            "reading": "zhè tào fángzi de fángzū bú guì, zhuāngxiū yě hěn búcuò.",
+            "ko": "이 집은 월세가 비싸지 않고 인테리어도 꽤 좋습니다.",
+            "uses": [
+              {
+                "wordId": "zh-3",
+                "text": "房租",
+                "start": 5,
+                "end": 7
+              },
+              {
+                "wordId": "zh-4",
+                "text": "装修",
+                "start": 10,
+                "end": 12
+              }
+            ]
+          },
+          {
+            "text": "今天我搬家，朋友帮我把家具搬进了客厅。",
+            "reading": "jīntiān wǒ bānjiā, péngyou bāng wǒ bǎ jiājù bān jìn le kètīng.",
+            "ko": "오늘 저는 이사를 했고, 친구가 가구를 거실로 옮겨 주었습니다.",
+            "uses": [
+              {
+                "wordId": "zh-1",
+                "text": "搬家",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "zh-5",
+                "text": "家具",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "我们先打扫了房间，然后整理了衣服和书。",
+            "reading": "wǒmen xiān dǎsǎo le fángjiān, ránhòu zhěnglǐ le yīfu hé shū.",
+            "ko": "우리는 먼저 방을 청소하고, 그다음 옷과 책을 정리했습니다.",
+            "uses": [
+              {
+                "wordId": "zh-7",
+                "text": "打扫",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "zh-6",
+                "text": "整理",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "邻居听到声音，特意过来拜访我们。",
+            "reading": "línjū tīngdào shēngyīn, tèyì guòlái bàifǎng wǒmen.",
+            "ko": "이웃이 소리를 듣고 일부러 우리를 찾아왔습니다.",
+            "uses": [
+              {
+                "wordId": "zh-8",
+                "text": "邻居",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "zh-9",
+                "text": "拜访",
+                "start": 11,
+                "end": 13
+              }
+            ]
+          },
+          {
+            "text": "他很热情，还送给我们一些水果。",
+            "reading": "tā hěn rèqíng, hái sòng gěi wǒmen yìxiē shuǐguǒ.",
+            "ko": "그는 매우 친절했고 과일도 좀 가져다주었습니다.",
+            "uses": []
+          },
+          {
+            "text": "我对新家非常满意。",
+            "reading": "wǒ duì xīn jiā fēicháng mǎnyì.",
+            "ko": "저는 새 집이 매우 마음에 듭니다.",
+            "uses": [
+              {
+                "wordId": "zh-10",
+                "text": "满意",
+                "start": 6,
+                "end": 8
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ja": {
+      "lang": "ja",
+      "level": "완전 초급 (JLPT N5 이하)",
+      "words": [
+        {
+          "id": "ja-1",
+          "word": "ケーキ",
+          "reading": "ケーキ",
+          "meaning": "케이크",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-2",
+          "word": "プレゼント",
+          "reading": "プレゼント",
+          "meaning": "선물",
+          "pos": "명사"
+        },
+        {
+          "id": "ja-3",
+          "word": "おいしい",
+          "reading": "おいしい",
+          "meaning": "맛있다",
+          "pos": "형용사"
+        },
+        {
+          "id": "ja-4",
+          "word": "うたう",
+          "reading": "うたう",
+          "meaning": "노래하다",
+          "pos": "동사"
+        },
+        {
+          "id": "ja-5",
+          "word": "おめでとう",
+          "reading": "おめでとう",
+          "meaning": "축하해요",
+          "pos": "표현"
+        }
+      ],
+      "passage": {
+        "title": "たんじょうびパーティー",
+        "titleKo": "생일 파티",
+        "situation": "친구의 생일 파티",
+        "sentences": [
+          {
+            "text": "今日は友だちのたんじょうびです。",
+            "reading": "きょうはともだちのたんじょうびです。",
+            "ko": "오늘은 친구의 생일이에요.",
+            "ruby": [
+              {
+                "t": "今日",
+                "r": "きょう"
+              },
+              {
+                "t": "は"
+              },
+              {
+                "t": "友",
+                "r": "とも"
+              },
+              {
+                "t": "だちのたんじょうびです。"
+              }
+            ],
+            "uses": []
+          },
+          {
+            "text": "わたしはプレゼントをかいました。",
+            "reading": "わたしはプレゼントをかいました。",
+            "ko": "저는 선물을 샀어요.",
+            "uses": [
+              {
+                "wordId": "ja-2",
+                "text": "プレゼント",
+                "start": 4,
+                "end": 9
+              }
+            ]
+          },
+          {
+            "text": "ケーキもかいました。",
+            "reading": "ケーキもかいました。",
+            "ko": "케이크도 샀어요.",
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "ケーキ",
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "text": "ケーキはとてもおいしいです。",
+            "reading": "ケーキはとてもおいしいです。",
+            "ko": "케이크는 아주 맛있어요.",
+            "uses": [
+              {
+                "wordId": "ja-1",
+                "text": "ケーキ",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "wordId": "ja-3",
+                "text": "おいしい",
+                "start": 7,
+                "end": 11
+              }
+            ]
+          },
+          {
+            "text": "みんなでうたいました。",
+            "reading": "みんなでうたいました。",
+            "ko": "모두 함께 노래했어요.",
+            "uses": [
+              {
+                "wordId": "ja-4",
+                "text": "うたい",
+                "start": 4,
+                "end": 7
+              }
+            ]
+          },
+          {
+            "text": "わたしは「おめでとう」といいました。",
+            "reading": "わたしは「おめでとう」といいました。",
+            "ko": "저는 \"축하해\"라고 말했어요.",
+            "uses": [
+              {
+                "wordId": "ja-5",
+                "text": "おめでとう",
+                "start": 5,
+                "end": 10
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "今日は",
+                  "title": "は (은/는)",
+                  "explain": "「は」는 말하는 주제를 나타내요. きょうは = 오늘은. 글자는 「は」지만 소리는 「わ」로 읽어요."
+                },
+                {
+                  "pattern": "友だちの",
+                  "title": "の (~의)",
+                  "explain": "「の」는 한국어의 「~의」와 같아요. ともだちの たんじょうび = 친구의 생일."
+                },
+                {
+                  "pattern": "です",
+                  "title": "です (~예요/~입니다)",
+                  "explain": "문장 끝에 붙여서 정중하게 말해요. たんじょうびです = 생일이에요."
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "プレゼントを",
+                  "title": "を (~을/를)",
+                  "explain": "「を」는 동작의 대상(목적어) 뒤에 붙어요. プレゼントを かう = 선물을 사다."
+                },
+                {
+                  "pattern": "かいました",
+                  "title": "~ました (~했어요)",
+                  "explain": "「かいます」(사요)의 과거 정중형이 「かいました」(샀어요)예요. ます를 ました로 바꾸면 돼요."
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "ケーキも",
+                  "title": "も (~도)",
+                  "explain": "「も」는 「~도」예요. 「は」나 「を」 대신 써요. ケーキも かいました = 케이크도 샀어요."
+                }
+              ]
+            },
+            {
+              "sentence": 4,
+              "items": [
+                {
+                  "pattern": "とても",
+                  "title": "とても (아주)",
+                  "explain": "형용사 앞에 놓아서 「아주, 매우」라는 뜻을 더해요."
+                },
+                {
+                  "pattern": "おいしいです",
+                  "title": "い형용사 + です",
+                  "explain": "「おいしい」는 い로 끝나는 형용사예요. 그대로 「です」만 붙이면 정중한 문장이 돼요."
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "みんなで",
+                  "title": "で (~이서, 함께)",
+                  "explain": "사람 뒤에 「で」를 붙이면 「~이서, 함께」라는 뜻이에요. みんなで = 모두 함께."
+                },
+                {
+                  "pattern": "うたいました",
+                  "title": "~ました (~했어요)",
+                  "explain": "「うたいます」(노래해요)의 과거 정중형이 「うたいました」(노래했어요)예요."
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "といいました",
+                  "title": "と (~라고)",
+                  "explain": "「と」는 말한 내용을 가리켜요. 「おめでとう」と いいました = \"축하해\"라고 말했어요."
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "「は」(은/는), 「を」(을/를), 「も」(도), 「の」(의)로 말의 역할을 나타내요.",
+            "「~ます」를 「~ました」로 바꾸면 과거(~했어요)가 돼요.",
+            "い형용사는 그대로 「です」를 붙이고, 「で」는 함께, 「と」는 ~라고 예요."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lang": "ko",
+      "level": "사회통합프로그램 4단계 이상",
+      "words": [
+        {
+          "id": "ko-1",
+          "word": "휴가",
+          "meaning": "일을 쉬는 날이나 기간",
+          "meaningZh": "休假",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-2",
+          "word": "신청하다",
+          "meaning": "하고 싶은 일을 해 달라고 정식으로 요청하다",
+          "meaningZh": "申请",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-3",
+          "word": "승인하다",
+          "meaning": "어떤 일을 해도 된다고 허락하다",
+          "meaningZh": "批准；同意",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-4",
+          "word": "업무",
+          "meaning": "직장에서 맡아서 하는 일",
+          "meaningZh": "业务；工作",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-5",
+          "word": "인수인계하다",
+          "meaning": "하던 일을 다음 사람에게 넘겨주다",
+          "meaningZh": "交接",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-6",
+          "word": "동료",
+          "meaning": "같은 곳에서 함께 일하는 사람",
+          "meaningZh": "同事",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-7",
+          "word": "상사",
+          "meaning": "직장에서 나보다 높은 자리에 있는 사람",
+          "meaningZh": "上司",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-8",
+          "word": "야근하다",
+          "meaning": "밤에 늦게까지 일하다",
+          "meaningZh": "加夜班",
+          "pos": "동사"
+        },
+        {
+          "id": "ko-9",
+          "word": "급여",
+          "meaning": "일을 하고 받는 돈",
+          "meaningZh": "工资；薪水",
+          "pos": "명사"
+        },
+        {
+          "id": "ko-10",
+          "word": "조정하다",
+          "meaning": "시간이나 계획을 알맞게 바꾸다",
+          "meaningZh": "调整",
+          "pos": "동사"
+        }
+      ],
+      "passage": {
+        "title": "휴가 신청",
+        "titleZh": "申请休假",
+        "situation": "직장에서 휴가를 신청하고 승인받는 상황",
+        "sentences": [
+          {
+            "text": "지난달에 계속 야근하느라고 휴가를 한 번도 쓰지 못했어요.",
+            "zh": "上个月一直在加夜班，一次假都没能休。",
+            "uses": [
+              {
+                "wordId": "ko-8",
+                "text": "야근하느라고",
+                "start": 8,
+                "end": 14
+              },
+              {
+                "wordId": "ko-1",
+                "text": "휴가",
+                "start": 15,
+                "end": 17
+              }
+            ]
+          },
+          {
+            "text": "이번에 휴가를 신청하려면 먼저 상사에게 말씀드려야 해요.",
+            "zh": "这次如果想申请休假，必须先向上司说一声。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "휴가",
+                "start": 4,
+                "end": 6
+              },
+              {
+                "wordId": "ko-2",
+                "text": "신청하려면",
+                "start": 8,
+                "end": 13
+              },
+              {
+                "wordId": "ko-7",
+                "text": "상사",
+                "start": 17,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "text": "제가 휴가를 가면 동료들이 제 업무를 맡을 텐데 걱정이 돼요.",
+            "zh": "我休假的话，同事们要接手我的工作，我有点担心。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "휴가",
+                "start": 3,
+                "end": 5
+              },
+              {
+                "wordId": "ko-6",
+                "text": "동료",
+                "start": 10,
+                "end": 12
+              },
+              {
+                "wordId": "ko-4",
+                "text": "업무",
+                "start": 17,
+                "end": 19
+              }
+            ]
+          },
+          {
+            "text": "그래서 출발 전에 업무를 인수인계하고 동료에게 설명했어요.",
+            "zh": "所以出发前我交接了工作，并向同事做了说明。",
+            "uses": [
+              {
+                "wordId": "ko-4",
+                "text": "업무",
+                "start": 10,
+                "end": 12
+              },
+              {
+                "wordId": "ko-5",
+                "text": "인수인계하고",
+                "start": 14,
+                "end": 20
+              },
+              {
+                "wordId": "ko-6",
+                "text": "동료",
+                "start": 21,
+                "end": 23
+              }
+            ]
+          },
+          {
+            "text": "상사는 일정을 조금 조정하면 괜찮을 것 같다고 하셨어요.",
+            "zh": "上司说，如果把日程稍微调整一下，应该没问题。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "상사",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ko-10",
+                "text": "조정하면",
+                "start": 11,
+                "end": 15
+              }
+            ]
+          },
+          {
+            "text": "오늘 오후에 상사가 휴가를 승인해 주셔서 정말 기뻤어요.",
+            "zh": "今天下午上司批准了我的休假，我真的很高兴。",
+            "uses": [
+              {
+                "wordId": "ko-7",
+                "text": "상사",
+                "start": 7,
+                "end": 9
+              },
+              {
+                "wordId": "ko-1",
+                "text": "휴가",
+                "start": 11,
+                "end": 13
+              },
+              {
+                "wordId": "ko-3",
+                "text": "승인해",
+                "start": 15,
+                "end": 18
+              }
+            ]
+          },
+          {
+            "text": "휴가 중에도 급여는 똑같이 나오니까 마음 편하게 쉴 수 있을 것 같아요.",
+            "zh": "休假期间工资照常发放，所以我可以安心地休息。",
+            "uses": [
+              {
+                "wordId": "ko-1",
+                "text": "휴가",
+                "start": 0,
+                "end": 2
+              },
+              {
+                "wordId": "ko-9",
+                "text": "급여",
+                "start": 7,
+                "end": 9
+              }
+            ]
+          }
+        ],
+        "grammar": {
+          "sentences": [
+            {
+              "sentence": 1,
+              "items": [
+                {
+                  "pattern": "야근하느라고",
+                  "title": "-느라고（因为忙于……）",
+                  "explain": "表示因为忙于做前一件事，导致后面的结果（多为负面）。前后主语必须相同。야근하느라고 휴가를 못 썼어요＝因为一直加夜班，没能休假。后句常用否定或消极内容。"
+                }
+              ]
+            },
+            {
+              "sentence": 2,
+              "items": [
+                {
+                  "pattern": "신청하려면",
+                  "title": "-(으)려면（如果想要……的话）",
+                  "explain": "\"想做某事的话\"，后面接必要的条件或做法。신청하려면 먼저 말씀드려야 해요＝想申请的话，得先说一声。注意：前面是意图，不能接过去式。"
+                },
+                {
+                  "pattern": "말씀드려야 해요",
+                  "title": "-아/어야 하다（必须……）",
+                  "explain": "表示\"必须、应该\"。말씀드리다是말하다的谦让语，对上司、长辈说话时使用，不能用于自己或平辈。"
+                }
+              ]
+            },
+            {
+              "sentence": 3,
+              "items": [
+                {
+                  "pattern": "맡을 텐데",
+                  "title": "-(으)ㄹ 텐데（想必……，所以……）",
+                  "explain": "先推测一个情况，再表达担心、遗憾或建议。동료들이 업무를 맡을 텐데 걱정이 돼요＝同事们大概要接手工作，我有点担心。推测的是对方或第三者的情况。"
+                }
+              ]
+            },
+            {
+              "sentence": 5,
+              "items": [
+                {
+                  "pattern": "조정하면",
+                  "title": "-(으)면（如果……）",
+                  "explain": "表示假设或条件。조정하면 괜찮을 것 같아요＝调整一下的话应该没问题。和-(으)려면不同：-(으)면是一般条件，-(으)려면是\"有意图\"。"
+                },
+                {
+                  "pattern": "괜찮을 것 같다고 하셨어요",
+                  "title": "-다고 하다（间接引语）",
+                  "explain": "转述别人的话。형용사 +-다고 하다：괜찮을 것 같다고 하셨어요＝（上司）说好像没问题。하셨어요中的-시-是对上司的尊敬。"
+                }
+              ]
+            },
+            {
+              "sentence": 6,
+              "items": [
+                {
+                  "pattern": "승인해 주셔서",
+                  "title": "-아/어 주다 + -아/어서",
+                  "explain": "-아/어 주다表示别人为我做某事，-(으)시-表示尊敬；-아/어서表示原因。상사가 승인해 주셔서 기뻤어요＝因为上司批准了，所以很高兴。"
+                }
+              ]
+            }
+          ],
+          "summary": [
+            "-느라고：因为忙于某事而导致不好的结果；-(으)려면：想要……的话。",
+            "-(으)ㄹ 텐데：推测+担心；-(으)면是一般假设，不要和-(으)려면混淆。",
+            "间接引语用-다고 하다，对上司用-시-和말씀드리다等敬语。"
+          ]
+        }
+      }
+    }
+  }
+}
